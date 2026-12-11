@@ -1,0 +1,9 @@
+{
+  "schema": "synth.project/v1",
+  "name": "anatomyAtlas-var-reference",
+  "domain": "anatomy",
+  "fiction": false,
+  "quality_profile": "exhibit",
+  "entry_source": "source/author.py",
+  "manifest": "manifest.q42.yaml"
+}

@@ -1,0 +1,1296 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1",
+  "handoff_bytes": 58957,
+  "handoff_sha256": "8df7495ddf69a34197739260573d3907bc4905a172f59c8f9129ae1f1eddf4e8",
+  "checked_at": "2026-11-29T12:12:08.166641+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\author.py",
+      "bytes": 78488,
+      "sha256": "a2728f9f34026095dba09fd22ad4b8c7114b8d89ab9e3a5421a0f52375bb02f3",
+      "claimed": "a2728f9f34026095dba09fd22ad4b8c7114b8d89ab9e3a5421a0f52375bb02f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.hmc",
+      "bytes": 14235241,
+      "sha256": "40e4e07d56870819d3e6caa79708f788e228ec3aa9bf6c90bfed4be539aedbbf",
+      "claimed": "40e4e07d56870819d3e6caa79708f788e228ec3aa9bf6c90bfed4be539aedbbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.hmc",
+      "bytes": 14235241,
+      "sha256": "40e4e07d56870819d3e6caa79708f788e228ec3aa9bf6c90bfed4be539aedbbf",
+      "claimed": "40e4e07d56870819d3e6caa79708f788e228ec3aa9bf6c90bfed4be539aedbbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 273599,
+      "sha256": "322c8dbd00c30f13b70c3a5cfb643effb42efb6e4dd9e72554e36618618cbde3",
+      "claimed": "322c8dbd00c30f13b70c3a5cfb643effb42efb6e4dd9e72554e36618618cbde3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 260219,
+      "sha256": "6f09b9afbb4941fc01faf0a9797280abc28263b2dafa169110e1308d58612456",
+      "claimed": "6f09b9afbb4941fc01faf0a9797280abc28263b2dafa169110e1308d58612456"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 305573,
+      "sha256": "a935b36e418e57fac797d4c282b5b21b130b19c934e9fe9f98378ccb08c0739a",
+      "claimed": "a935b36e418e57fac797d4c282b5b21b130b19c934e9fe9f98378ccb08c0739a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\exact-midsagittal\\preview\\front-view-assumed.png",
+      "bytes": 180559,
+      "sha256": "cee7725b24acd2e7ccdfaf39fb1b2a6edd1553b0df45a8a281ce7a0fc9ade1a1",
+      "claimed": "cee7725b24acd2e7ccdfaf39fb1b2a6edd1553b0df45a8a281ce7a0fc9ade1a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\exact-midsagittal\\preview\\side-view-assumed.png",
+      "bytes": 240610,
+      "sha256": "6325dbc4bc0ab94b19482f2b036bca3520fdbfc6cc3c35bdc10ce06e7312ec80",
+      "claimed": "6325dbc4bc0ab94b19482f2b036bca3520fdbfc6cc3c35bdc10ce06e7312ec80"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\exact-midsagittal\\preview\\three-quarter-view-assumed.png",
+      "bytes": 229134,
+      "sha256": "a7fe304e21678ecba7b20368d1eea9fac2537bb342da18c97e8035088f32e5b4",
+      "claimed": "a7fe304e21678ecba7b20368d1eea9fac2537bb342da18c97e8035088f32e5b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-06-07\\p50\\preview\\front-view-assumed.png",
+      "bytes": 277448,
+      "sha256": "dc5a34b82ac24747cf8fdcd7ed29622403090ff5733b679d09e36b52b8a1eb5c",
+      "claimed": "dc5a34b82ac24747cf8fdcd7ed29622403090ff5733b679d09e36b52b8a1eb5c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-12-13\\p50\\preview\\front-view-assumed.png",
+      "bytes": 275377,
+      "sha256": "9d5e0e9cd03889205b9cee495c68f64aff47bc9ef039a0d01ab7ac3ddab2502b",
+      "claimed": "9d5e0e9cd03889205b9cee495c68f64aff47bc9ef039a0d01ab7ac3ddab2502b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p50\\preview\\front-view-assumed.png",
+      "bytes": 273599,
+      "sha256": "322c8dbd00c30f13b70c3a5cfb643effb42efb6e4dd9e72554e36618618cbde3",
+      "claimed": "322c8dbd00c30f13b70c3a5cfb643effb42efb6e4dd9e72554e36618618cbde3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference-thoracoabdominal-calibration-lumen.10d",
+      "bytes": 538816,
+      "sha256": "ae06d49ff0315f6a3b6a7f03fd35c1feda7fc7de9b3fa12d45b5fcdba52d4bb5",
+      "claimed": "ae06d49ff0315f6a3b6a7f03fd35c1feda7fc7de9b3fa12d45b5fcdba52d4bb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference-thoracoabdominal-calibration-lumen.sdfb",
+      "bytes": 392896,
+      "sha256": "039d42ceaab0f598a9e3629b1f0855e61866562d4a39601a0195aed554b4e468",
+      "claimed": "039d42ceaab0f598a9e3629b1f0855e61866562d4a39601a0195aed554b4e468"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\sections\\parasagittal-thoracoabdominal-envelope.json",
+      "bytes": 1323,
+      "sha256": "5d2a23b316137be850c8d847cc5ae01a596b5a7472caf841d5d3616bdf0c0aa1",
+      "claimed": "5d2a23b316137be850c8d847cc5ae01a596b5a7472caf841d5d3616bdf0c0aa1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\sections\\axial-trunk-reference.json",
+      "bytes": 1337,
+      "sha256": "5c5e731ebbd4918a70a85382178fd250b2e17787aa125cd22156e4d38b45629f",
+      "claimed": "5c5e731ebbd4918a70a85382178fd250b2e17787aa125cd22156e4d38b45629f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.10d",
+      "bytes": 542720,
+      "sha256": "52cf29d5ebcb7fa963b03e6e957ac30ec2bd4d703cbd9ca3f0022c97c0d6a22d",
+      "claimed": "52cf29d5ebcb7fa963b03e6e957ac30ec2bd4d703cbd9ca3f0022c97c0d6a22d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.sdfb",
+      "bytes": 392896,
+      "sha256": "039d42ceaab0f598a9e3629b1f0855e61866562d4a39601a0195aed554b4e468",
+      "claimed": "039d42ceaab0f598a9e3629b1f0855e61866562d4a39601a0195aed554b4e468"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\authoring\\cavity-pass-0.vibe",
+      "bytes": 179851,
+      "sha256": "953fc0653bfc9962553db6fdf55a0a4c262bd8fe7fe66e4e5453bfbfe6be272f",
+      "claimed": "953fc0653bfc9962553db6fdf55a0a4c262bd8fe7fe66e4e5453bfbfe6be272f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference-craniospinal-calibration-lumen.10d",
+      "bytes": 238464,
+      "sha256": "f6700d8a34179d365988998eb3a5fa4a5d56b85fa44df5c45b8bc93e0a1ce1e1",
+      "claimed": "f6700d8a34179d365988998eb3a5fa4a5d56b85fa44df5c45b8bc93e0a1ce1e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference-craniospinal-calibration-lumen.sdfb",
+      "bytes": 172864,
+      "sha256": "595e0b0cb07007bcf6b58da00b2d8dea093c402e14ea2cd0c5f01f9c0c94caeb",
+      "claimed": "595e0b0cb07007bcf6b58da00b2d8dea093c402e14ea2cd0c5f01f9c0c94caeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\sections\\coronal-allometric-variation.json",
+      "bytes": 1315,
+      "sha256": "bea411cd5bdf4ff4c47bdbeac64cdc8102d7a4af37b6f1b012c01e5cac75cf35",
+      "claimed": "bea411cd5bdf4ff4c47bdbeac64cdc8102d7a4af37b6f1b012c01e5cac75cf35"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\authoring\\cavity-pass-1.vibe",
+      "bytes": 175647,
+      "sha256": "6676c4668c4ec3f547d2939e37cce4c6caa5dec071b99a0ced5e18c2296532ba",
+      "claimed": "6676c4668c4ec3f547d2939e37cce4c6caa5dec071b99a0ced5e18c2296532ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\details\\exact-midsagittal.10d",
+      "bytes": 87552,
+      "sha256": "acd4bd594f3fa444248caceecc7164c2a9a0c99e57468cb070167c0485ee5ed6",
+      "claimed": "acd4bd594f3fa444248caceecc7164c2a9a0c99e57468cb070167c0485ee5ed6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\authoring\\exact-midsagittal.vibe",
+      "bytes": 174629,
+      "sha256": "e4b730477ca73c728e9244c6194d0c8cc6a9d2ad78ca04efe4a172f8fa0f5862",
+      "claimed": "e4b730477ca73c728e9244c6194d0c8cc6a9d2ad78ca04efe4a172f8fa0f5862"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p05\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "ca1d990eebfcd8602bf7980ea5847c84a21c4771b0907feecaf3c482712e68f2",
+      "claimed": "ca1d990eebfcd8602bf7980ea5847c84a21c4771b0907feecaf3c482712e68f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p05\\liver.10d",
+      "bytes": 44928,
+      "sha256": "f19f6f139d00fd68af57744ade630e5cf91d45ea6924c635b1101744fc5183c9",
+      "claimed": "f19f6f139d00fd68af57744ade630e5cf91d45ea6924c635b1101744fc5183c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p05\\source.vibe",
+      "bytes": 199979,
+      "sha256": "f2c888ad93bdf7e33f5b08f555144fa763ad9e79733efa140c83924128a9dc9c",
+      "claimed": "f2c888ad93bdf7e33f5b08f555144fa763ad9e79733efa140c83924128a9dc9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p05\\measurement.json",
+      "bytes": 1561,
+      "sha256": "293ff22151b5397560979a2e3c793f248cc21533862c4627a985091da07e8f49",
+      "claimed": "293ff22151b5397560979a2e3c793f248cc21533862c4627a985091da07e8f49"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p50\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "49e1812086d2315f954887e94a38679823c1f8809aec4d750ccaf04aa645ae58",
+      "claimed": "49e1812086d2315f954887e94a38679823c1f8809aec4d750ccaf04aa645ae58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p50\\liver.10d",
+      "bytes": 45184,
+      "sha256": "8bb72c6fe17c72721d07bcc973502a43e81e64e481c461cd017d0e1bdd9a8420",
+      "claimed": "8bb72c6fe17c72721d07bcc973502a43e81e64e481c461cd017d0e1bdd9a8420"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p50\\source.vibe",
+      "bytes": 199966,
+      "sha256": "9c4dc89eeabfa126d2619cd27cd2fb626d018480020fd14430e403c84c5ea6b1",
+      "claimed": "9c4dc89eeabfa126d2619cd27cd2fb626d018480020fd14430e403c84c5ea6b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p50\\measurement.json",
+      "bytes": 1561,
+      "sha256": "7d5d7d09590678608e057dbf658293242c09db6de6aaabd7ce1d00842417f2d0",
+      "claimed": "7d5d7d09590678608e057dbf658293242c09db6de6aaabd7ce1d00842417f2d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p95\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "5ef548a95e0e4a2e902b3d655244dda40064cf04f5798a0f6be8d6a9602b09e6",
+      "claimed": "5ef548a95e0e4a2e902b3d655244dda40064cf04f5798a0f6be8d6a9602b09e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p95\\liver.10d",
+      "bytes": 46016,
+      "sha256": "f2f7afaeec066a794714b8229f9202ee0c92d5b174e4def3d4e02e8b2d46fbe5",
+      "claimed": "f2f7afaeec066a794714b8229f9202ee0c92d5b174e4def3d4e02e8b2d46fbe5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p95\\source.vibe",
+      "bytes": 199933,
+      "sha256": "8e841225ce4752890b80f94d923f7335116be8ed384d144761288374c29ad52f",
+      "claimed": "8e841225ce4752890b80f94d923f7335116be8ed384d144761288374c29ad52f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-06-07\\p95\\measurement.json",
+      "bytes": 1561,
+      "sha256": "a0058079dc21e33dcdc323197a33e52f1e6c1ce3ae219b87e4537ee219c191e2",
+      "claimed": "a0058079dc21e33dcdc323197a33e52f1e6c1ce3ae219b87e4537ee219c191e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p05\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "5fc3f18d884aa70683c95dd1fb0e9e16e008b671ec7da1587939fda08ed194f0",
+      "claimed": "5fc3f18d884aa70683c95dd1fb0e9e16e008b671ec7da1587939fda08ed194f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p05\\liver.10d",
+      "bytes": 46272,
+      "sha256": "8764f4fcc3f4af15d2b9123a2aeabd1da567903f8de7306732f0ac7e68d3cf09",
+      "claimed": "8764f4fcc3f4af15d2b9123a2aeabd1da567903f8de7306732f0ac7e68d3cf09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p05\\source.vibe",
+      "bytes": 199965,
+      "sha256": "beac82f5c90e6a32449639d06347f1ecc767a346cc478bedda3ac91c882c3e96",
+      "claimed": "beac82f5c90e6a32449639d06347f1ecc767a346cc478bedda3ac91c882c3e96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p05\\measurement.json",
+      "bytes": 1561,
+      "sha256": "a32e87181ac072bd14e0d2e814c23a76397340fcf1db07579159bbcc12fcfaeb",
+      "claimed": "a32e87181ac072bd14e0d2e814c23a76397340fcf1db07579159bbcc12fcfaeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p50\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "56fee59e4bbbced6f9892f565edc6b4191bbd5461395d5fdd84f1ce360f60b06",
+      "claimed": "56fee59e4bbbced6f9892f565edc6b4191bbd5461395d5fdd84f1ce360f60b06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p50\\liver.10d",
+      "bytes": 46784,
+      "sha256": "95588603e73ea4dd854a3d542410d22b08825843298f77f4309dbdd7c99fd4c4",
+      "claimed": "95588603e73ea4dd854a3d542410d22b08825843298f77f4309dbdd7c99fd4c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p50\\source.vibe",
+      "bytes": 199935,
+      "sha256": "efa45da208e649f45fc6c778262435e6aa13397d7176ccab35424deed1b035dc",
+      "claimed": "efa45da208e649f45fc6c778262435e6aa13397d7176ccab35424deed1b035dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p50\\measurement.json",
+      "bytes": 1564,
+      "sha256": "0435cca2123bd43dcd4e06740fc69950a2f3c17d803b370fb08eae67fee025c0",
+      "claimed": "0435cca2123bd43dcd4e06740fc69950a2f3c17d803b370fb08eae67fee025c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p95\\envelope.10d",
+      "bytes": 144256,
+      "sha256": "98930014049989975ee87c794ad3ed3f6993fc9a0ed5f3f1fbe2cc11a2424d3c",
+      "claimed": "98930014049989975ee87c794ad3ed3f6993fc9a0ed5f3f1fbe2cc11a2424d3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p95\\liver.10d",
+      "bytes": 45440,
+      "sha256": "2b9f24b367df85ac5187eb1d24c6238dd2ff6166799f7e4ad467819be24c295f",
+      "claimed": "2b9f24b367df85ac5187eb1d24c6238dd2ff6166799f7e4ad467819be24c295f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p95\\source.vibe",
+      "bytes": 199925,
+      "sha256": "0357a59ba5fac0337554c224c07f1756607c9792492350dd4e12017bd9268259",
+      "claimed": "0357a59ba5fac0337554c224c07f1756607c9792492350dd4e12017bd9268259"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\girls-12-13\\p95\\measurement.json",
+      "bytes": 1564,
+      "sha256": "de361e2c10635a2a1c1549dd4e09c248f1f41ab9be09b8f89fece5f5a9984116",
+      "claimed": "de361e2c10635a2a1c1549dd4e09c248f1f41ab9be09b8f89fece5f5a9984116"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p05\\envelope.10d",
+      "bytes": 145088,
+      "sha256": "efce929a07e782343cb6c2b9a9710e4c33be0b37ad84df5c1a15902a705342f6",
+      "claimed": "efce929a07e782343cb6c2b9a9710e4c33be0b37ad84df5c1a15902a705342f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p05\\liver.10d",
+      "bytes": 46784,
+      "sha256": "451cfe70cdb05c20196cd2f70240e21b2704e58c8a00f998376b39eb31d0555b",
+      "claimed": "451cfe70cdb05c20196cd2f70240e21b2704e58c8a00f998376b39eb31d0555b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p05\\source.vibe",
+      "bytes": 199971,
+      "sha256": "14689a9db67bd0ff6b90aefdd6d34a8b93e10f1525d4571d1ca50abbf88086fd",
+      "claimed": "14689a9db67bd0ff6b90aefdd6d34a8b93e10f1525d4571d1ca50abbf88086fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p05\\measurement.json",
+      "bytes": 1562,
+      "sha256": "b1f63935eb1161f107f40c46df07284165701cb69f74a240816aae96da4cd866",
+      "claimed": "b1f63935eb1161f107f40c46df07284165701cb69f74a240816aae96da4cd866"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p50\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "bf8b4b0d95190e37dbdb4192a1af07bf5df11504d500133a7ab55c8af0b30472",
+      "claimed": "bf8b4b0d95190e37dbdb4192a1af07bf5df11504d500133a7ab55c8af0b30472"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p50\\liver.10d",
+      "bytes": 45696,
+      "sha256": "97aa026a9d8284760e3d7f8bb1971ca9e4ea3141d57f19b2b36663a6a9fbb7d5",
+      "claimed": "97aa026a9d8284760e3d7f8bb1971ca9e4ea3141d57f19b2b36663a6a9fbb7d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p50\\radial-depth-d20.10d",
+      "bytes": 42624,
+      "sha256": "61a00ab7b78e380d8954ac71844ea2f119619ddc9987159f4a8fdf2c540694b1",
+      "claimed": "61a00ab7b78e380d8954ac71844ea2f119619ddc9987159f4a8fdf2c540694b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p50\\radial-depth-d50.10d",
+      "bytes": 42880,
+      "sha256": "32e01e522f98a7af7bcf72b2cf2b646f8a4d5ec3902f362240f2c77e319207a8",
+      "claimed": "32e01e522f98a7af7bcf72b2cf2b646f8a4d5ec3902f362240f2c77e319207a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p50\\radial-depth-d80.10d",
+      "bytes": 42624,
+      "sha256": "c1bca498af1c529acb228db958754406528d90b7cb09913b5e2ecf6c31b630ff",
+      "claimed": "c1bca498af1c529acb228db958754406528d90b7cb09913b5e2ecf6c31b630ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p50\\source.vibe",
+      "bytes": 268819,
+      "sha256": "64b783e30a3a5cf5003a82cecd650c5efa610855c73136b34db639cd69df3002",
+      "claimed": "64b783e30a3a5cf5003a82cecd650c5efa610855c73136b34db639cd69df3002"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p50\\measurement.json",
+      "bytes": 1563,
+      "sha256": "279d0f8b409cd788d644d2f18f7395b703b94a1d6845cc53556e98d7c24aeaca",
+      "claimed": "279d0f8b409cd788d644d2f18f7395b703b94a1d6845cc53556e98d7c24aeaca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p95\\envelope.10d",
+      "bytes": 144000,
+      "sha256": "71a86fb4a1436291d7c7d21902b22e3c71f76f2bf4ae8d29e6a9c72fbc3cc0fb",
+      "claimed": "71a86fb4a1436291d7c7d21902b22e3c71f76f2bf4ae8d29e6a9c72fbc3cc0fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p95\\liver.10d",
+      "bytes": 45696,
+      "sha256": "1ff4b068925b254dbe60a4a0bb052b0b89f0671639f3c7390e7bd015087edef4",
+      "claimed": "1ff4b068925b254dbe60a4a0bb052b0b89f0671639f3c7390e7bd015087edef4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p95\\source.vibe",
+      "bytes": 199933,
+      "sha256": "d6d1bf1e26658c1952480ed2e15c4a097497668d8ed6d11209a114f9bfaa0ff8",
+      "claimed": "d6d1bf1e26658c1952480ed2e15c4a097497668d8ed6d11209a114f9bfaa0ff8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\women-20-29\\p95\\measurement.json",
+      "bytes": 1564,
+      "sha256": "7fdc4f97b553fdf84026b5592391863a1183e00cee6bd7f8682f5b9adc5b7efe",
+      "claimed": "7fdc4f97b553fdf84026b5592391863a1183e00cee6bd7f8682f5b9adc5b7efe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\reference\\continuity-gate.json",
+      "bytes": 6979,
+      "sha256": "7bbcadd8d66f067d5b9aa8caaca12a9e27ef58fb835610e311e8c6969261b4e7",
+      "claimed": "7bbcadd8d66f067d5b9aa8caaca12a9e27ef58fb835610e311e8c6969261b4e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\source.vibe",
+      "bytes": 174427,
+      "sha256": "32149eca6d48bc294c6739b92cbe68becfe9d7f61ce418f0ea60979d038a097d",
+      "claimed": "32149eca6d48bc294c6739b92cbe68becfe9d7f61ce418f0ea60979d038a097d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\element.n3",
+      "bytes": 20669,
+      "sha256": "18fa2148d54846f2be0d850a97f049e33ab36b7697e3efdb738686c1aca92bce",
+      "claimed": "18fa2148d54846f2be0d850a97f049e33ab36b7697e3efdb738686c1aca92bce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 4735,
+      "sha256": "69e0ebe1b552a5c67dfa87dbf8035371af5b9dacee3f297a695ac951403733e8",
+      "claimed": "69e0ebe1b552a5c67dfa87dbf8035371af5b9dacee3f297a695ac951403733e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\partonomy-rules.n3",
+      "bytes": 505,
+      "sha256": "4d87e099bd1a9bb6766bbd8b32edb7be4384993b495b3667fa3feadc2e968af0",
+      "claimed": "4d87e099bd1a9bb6766bbd8b32edb7be4384993b495b3667fa3feadc2e968af0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\authorship.n3",
+      "bytes": 750,
+      "sha256": "1d3cad40521b4b7a36c31d102c8e5285c27acff02fd481d57b6e42c56b0bdbb6",
+      "claimed": "1d3cad40521b4b7a36c31d102c8e5285c27acff02fd481d57b6e42c56b0bdbb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\element.shex",
+      "bytes": 348,
+      "sha256": "a6ad80a10dd840db8c325d555756ce1172521d2303f5e1e6dc0b20813fc8cc78",
+      "claimed": "a6ad80a10dd840db8c325d555756ce1172521d2303f5e1e6dc0b20813fc8cc78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\species.md",
+      "bytes": 1801,
+      "sha256": "a9cb766189adfa50289a7fe8cc8d7640e5bf4f318313f0f48dc5f1f4174b8a1d",
+      "claimed": "a9cb766189adfa50289a7fe8cc8d7640e5bf4f318313f0f48dc5f1f4174b8a1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\element.shacl.ttl",
+      "bytes": 1086,
+      "sha256": "4c9fddde25ae75ae30e16af1781cbf91fe0f10fde91b64b6ae0d22f09d865a37",
+      "claimed": "4c9fddde25ae75ae30e16af1781cbf91fe0f10fde91b64b6ae0d22f09d865a37"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 750,
+      "sha256": "1d3cad40521b4b7a36c31d102c8e5285c27acff02fd481d57b6e42c56b0bdbb6",
+      "claimed": "1d3cad40521b4b7a36c31d102c8e5285c27acff02fd481d57b6e42c56b0bdbb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\element.q42",
+      "bytes": 13345,
+      "sha256": "bf155566a37e65845b5d7aee3a16e8d025ace7bcec9f697dc2f4b04cf9c04383",
+      "claimed": "bf155566a37e65845b5d7aee3a16e8d025ace7bcec9f697dc2f4b04cf9c04383"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.q42",
+      "bytes": 13345,
+      "sha256": "3bce58a5ff16c09e910cb68e0330b2e6c5ad555b74fd2ac7640c891573e98517",
+      "claimed": "3bce58a5ff16c09e910cb68e0330b2e6c5ad555b74fd2ac7640c891573e98517"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\source-register.json",
+      "bytes": 2072,
+      "sha256": "1e577eb20e112eeb1eca2b90df08345b3a2c1e7696d5be2947c4a79df99eb2e6",
+      "claimed": "1e577eb20e112eeb1eca2b90df08345b3a2c1e7696d5be2947c4a79df99eb2e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\export\\semantic-parity.json",
+      "bytes": 5096,
+      "sha256": "da695c93c557cd84d4957c6b2cce454dffc3839a7e118045b61e420b88771746",
+      "claimed": "da695c93c557cd84d4957c6b2cce454dffc3839a7e118045b61e420b88771746"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\topology-and-openings.json",
+      "bytes": 153979,
+      "sha256": "2e7292f3bdff969f8632e022ee563bd7bd17f5f59ce1014be4afded0e2396c7f",
+      "claimed": "2e7292f3bdff969f8632e022ee563bd7bd17f5f59ce1014be4afded0e2396c7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\cavity-iri-gate.json",
+      "bytes": 9631,
+      "sha256": "b301b9bd2b44ce591d7aa30eb96ed0638a7d59c6d0c892d7f9d17252db2499c6",
+      "claimed": "b301b9bd2b44ce591d7aa30eb96ed0638a7d59c6d0c892d7f9d17252db2499c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\verify-outputs.log",
+      "bytes": 2423,
+      "sha256": "45181ecb6d08c6db5ec261e8d4d6115c814a8c6006b975d899522e73a8def737",
+      "claimed": "45181ecb6d08c6db5ec261e8d4d6115c814a8c6006b975d899522e73a8def737"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict-reopen.log",
+      "bytes": 640,
+      "sha256": "036083bdb7f7d2a057b9667a2712621d9d8032b96534eb91ea2c58a748603695",
+      "claimed": "036083bdb7f7d2a057b9667a2712621d9d8032b96534eb91ea2c58a748603695"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\validate-model.log",
+      "bytes": 7348,
+      "sha256": "9e720cc17b66edbda3eda5ad1f5059c02e48a7996047d440e470a36b62652ac5",
+      "claimed": "9e720cc17b66edbda3eda5ad1f5059c02e48a7996047d440e470a36b62652ac5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\model-parameter-ledger.json",
+      "bytes": 5916,
+      "sha256": "832ffeba98efadd0299056a0e43d61c5dd3e14b90cd5765f205bf983c7b612bf",
+      "claimed": "832ffeba98efadd0299056a0e43d61c5dd3e14b90cd5765f205bf983c7b612bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\native-model-validation-receipt.json",
+      "bytes": 5595,
+      "sha256": "12e1478a330b4da69fc23c894cca9bf335d1e204ad685fcdafb9a060fa567d91",
+      "claimed": "12e1478a330b4da69fc23c894cca9bf335d1e204ad685fcdafb9a060fa567d91"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\hmc-member-sha256.json",
+      "bytes": 8517,
+      "sha256": "cabf07e5c4f125b52427348d9755ccc55764793cf8f26e874e196ab5cc72c391",
+      "claimed": "cabf07e5c4f125b52427348d9755ccc55764793cf8f26e874e196ab5cc72c391"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\repack.vibe",
+      "bytes": 5530,
+      "sha256": "5f7f5a2231b8c4580506fde5f7103bc5676a6f5d10c1956f0228b7e098037660",
+      "claimed": "5f7f5a2231b8c4580506fde5f7103bc5676a6f5d10c1956f0228b7e098037660"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\preview\\review-receipt.json",
+      "bytes": 3907,
+      "sha256": "6e45d97b8ac0b7c32bb7a41edb090f87c3b6a0f15230200d48e920cd03d788cb",
+      "claimed": "6e45d97b8ac0b7c32bb7a41edb090f87c3b6a0f15230200d48e920cd03d788cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\geometry\\geometry-gate.json",
+      "bytes": 144934,
+      "sha256": "570609018c699ee8eaf3d595dcdded6831ed1ee6ddec810c5506dd2e70f1a9ed",
+      "claimed": "570609018c699ee8eaf3d595dcdded6831ed1ee6ddec810c5506dd2e70f1a9ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\geometry\\export\\anatomy.10d",
+      "bytes": 144832,
+      "sha256": "21a274e8d8fe0b6dcd4ccfb538aa5fb72dac7ba77270782248394d64d3ef72e3",
+      "claimed": "21a274e8d8fe0b6dcd4ccfb538aa5fb72dac7ba77270782248394d64d3ef72e3"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\exact-midsagittal\\source-leaf.hmc",
+      "bytes": 275738,
+      "sha256": "5e8726e80d58db7bb88f8e5e1d533b36907ce8e0b8f7e6ea3ebf6e1875bb1c9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\geometry\\source-leaf.hmc",
+      "bytes": 337158,
+      "sha256": "302625264dff0a0a862a944b9bee4db40cb536230767c3a1fb033cf23c2e441b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\sections-ssm\\reference-thoracoabdominal-calibration-lumen\\source-leaf.hmc",
+      "bytes": 2076346,
+      "sha256": "5f1342810d09868f818f19783115fa2599ea219ec0fce6163b9ae4bea085901d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\sections-local\\reference-craniospinal-calibration-lumen\\source-leaf.hmc",
+      "bytes": 612373,
+      "sha256": "83b31edf22d63bba95221459d44486428890a2feaf8758448b9d0615fd85dafc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\sections\\reference-craniospinal-calibration-lumen\\source-leaf.hmc",
+      "bytes": 841740,
+      "sha256": "a9bce6faaddec0a40cb5fc14b27f6dd576efda3c54518bd5fa8cde6f2e61589b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p05\\source-leaf.hmc",
+      "bytes": 411683,
+      "sha256": "2784dfbaefb68cd2eb6e055763b853662cd6240f1a3eba7e18c2fe97384e6ba2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p50\\source-leaf.hmc",
+      "bytes": 627050,
+      "sha256": "c964193cb5237dbe5d0da40d005241a4ccaf49c18c8b03f547d81addcf564fc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p95\\source-leaf.hmc",
+      "bytes": 411680,
+      "sha256": "20a1e04717e6c300d3edfe746226b7bff570cec7daa5c41fed15eb852ba9d266"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-12-13\\p05\\source-leaf.hmc",
+      "bytes": 411675,
+      "sha256": "4c8c6c1097ba2c23ad708ec5fe5fb000db029a5d075df8d5ea71b3c9250179b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-12-13\\p50\\source-leaf.hmc",
+      "bytes": 411675,
+      "sha256": "0b8bc6584805daa46a15f3252dacd09417e970fee0ea8a351a757cad66862188"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-12-13\\p95\\source-leaf.hmc",
+      "bytes": 411684,
+      "sha256": "0fe821d69852c71ac1d67f6d7c757df8ca6e4ef92e39857fb584e1bfd9bb4214"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-06-07\\p05\\source-leaf.hmc",
+      "bytes": 407590,
+      "sha256": "e8969bf8e2fb24ab514148ccea7ee9ba351e13c98d40046960a90c2897e4c82c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-06-07\\p50\\source-leaf.hmc",
+      "bytes": 411686,
+      "sha256": "6679c1dfce6aa43841e9b2a1c0ee5ddf9fb9663fed16664f83517479ba9e4fb7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-06-07\\p95\\source-leaf.hmc",
+      "bytes": 411676,
+      "sha256": "a66337ccbb9e77c41fad62d974f4063c7be9d9385b93e58e81acb00c688b21f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-c\\geometry\\source-leaf.hmc",
+      "bytes": 337161,
+      "sha256": "e877e24625f0e5d01ab4eab61af21e760533b1f6362bce1e147475271be1b060"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\exact-midsagittal\\source-leaf.hmc",
+      "bytes": 468247,
+      "sha256": "db280c2c02a30e55327853cc47170cf01e64703ac75b54fb4ed1305b6ca2b3c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\geometry\\source-leaf.hmc",
+      "bytes": 611585,
+      "sha256": "bce3fb9eefe1b4283de18ef6addc143cb643018acfe22a27e20bd61fa95dc7d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p05\\source-leaf.hmc",
+      "bytes": 682020,
+      "sha256": "ef73025892db8e9af82dc841a06b468dc31b8734e9b57a9cdf3d860a3db21794"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p50\\source-leaf.hmc",
+      "bytes": 897391,
+      "sha256": "52bba30582b40bedd2a6a71a9cdc7d58b62e3b3f2f33eecd837a780d20ebd96e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p95\\source-leaf.hmc",
+      "bytes": 682017,
+      "sha256": "607839a2a08289333c8a0173ee36ab0d33c2a32bf34562b213c7fe15de02f78d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-12-13\\p05\\source-leaf.hmc",
+      "bytes": 682021,
+      "sha256": "8bcb3a2d2e48cb35e617bb9dfd4b2d58ae784469191803021ca90843ec5e6e69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-12-13\\p50\\source-leaf.hmc",
+      "bytes": 682024,
+      "sha256": "9765f9fddfda16a3137ef53d47be3aa1e04a36629dd0991a2d9e390114f092d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-12-13\\p95\\source-leaf.hmc",
+      "bytes": 682019,
+      "sha256": "01ca927c702fc2ffa2f0d243cb2ca649779925c54d1aa5de5b181eb37553aad9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-06-07\\p05\\source-leaf.hmc",
+      "bytes": 682024,
+      "sha256": "6b4fce5e774ebecd2f13a05b286a740249141f6c0455121bd57d1bb422f751e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-06-07\\p50\\source-leaf.hmc",
+      "bytes": 682016,
+      "sha256": "034acd32072ccfa83b045360659d15544c19ba1448f22f13d08fb8f8cb91dd9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-06-07\\p95\\source-leaf.hmc",
+      "bytes": 682014,
+      "sha256": "de704c2217462c9d0238c4d104e6f4f01213bb67647647e6e3a66ee073b8edd7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\sections-ssm\\reference-thoracoabdominal-calibration-lumen\\source-leaf.hmc",
+      "bytes": 2518716,
+      "sha256": "505411d9305e1e917f45ad14dca62536340c64fdf1d3e14f759fba9a92a2ad94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\sections\\reference-craniospinal-calibration-lumen\\source-leaf.hmc",
+      "bytes": 1116170,
+      "sha256": "d6dda71e91c938957e386603145240444fa3d031eb2ed50226c7faa386e64a9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p05\\source-leaf.hmc",
+      "bytes": 686116,
+      "sha256": "92956ac5d3653fac7a401c1823368fe312a6dc933ca577fa1c7a9b221f466160"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p50\\source-leaf.hmc",
+      "bytes": 901486,
+      "sha256": "5963a37d51f0b8203b6a47f510f2e4427086e37d8ffbcc727d750945c0affc2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p95\\source-leaf.hmc",
+      "bytes": 686117,
+      "sha256": "adb68018dff164b4b34e95ab7cbb3ef2358069e3a5bf595e34ae07816a8019b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-12-13\\p05\\source-leaf.hmc",
+      "bytes": 686119,
+      "sha256": "1fbd04fce7afd833087b875481bf4129b77ee8f8c1c14047f45c9754e0ad1c6e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-12-13\\p50\\source-leaf.hmc",
+      "bytes": 686114,
+      "sha256": "9bdeea83c87f7573100d7fe416bb58e66f15f08fff3048915ca01dd1b7aa345b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-12-13\\p95\\source-leaf.hmc",
+      "bytes": 686121,
+      "sha256": "e076fea26570a051669502f9cab7ef66021e8f3851418dddb9ddfed087338667"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-06-07\\p05\\source-leaf.hmc",
+      "bytes": 682022,
+      "sha256": "5cfaadf95f7f879310798d7bc6468ba95e95b89d23a749c06742e2edd83ea21c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-06-07\\p50\\source-leaf.hmc",
+      "bytes": 682025,
+      "sha256": "bdde2ebacdc97149e6227b1b5075db4adb16af0deab6a10b5a6d2912c079193c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-06-07\\p95\\source-leaf.hmc",
+      "bytes": 686108,
+      "sha256": "4da5d61be9c4f3af8e9e42f132c9db818b0ab61ad12da93d84972d7b4e102fbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-a\\geometry\\source-leaf.hmc",
+      "bytes": 607495,
+      "sha256": "2e4de91eedbb01c6245d7368665226b35d5a881d73807eb8ce44b51b71410a62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\sections-ssm\\reference-thoracoabdominal-calibration-lumen\\export\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.10d",
+      "bytes": 542720,
+      "sha256": "52cf29d5ebcb7fa963b03e6e957ac30ec2bd4d703cbd9ca3f0022c97c0d6a22d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\sections-ssm\\reference-thoracoabdominal-calibration-lumen\\export\\reference-thoracoabdominal-calibration-lumen.10d",
+      "bytes": 538816,
+      "sha256": "ae06d49ff0315f6a3b6a7f03fd35c1feda7fc7de9b3fa12d45b5fcdba52d4bb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\sections-local\\reference-craniospinal-calibration-lumen\\export\\reference-craniospinal-calibration-lumen.10d",
+      "bytes": 238464,
+      "sha256": "f6700d8a34179d365988998eb3a5fa4a5d56b85fa44df5c45b8bc93e0a1ce1e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\sections\\reference-craniospinal-calibration-lumen\\export\\reference-craniospinal-calibration-lumen.10d",
+      "bytes": 394816,
+      "sha256": "1fd20fe45ff501e8334a30ac9f0815c7aa019ef61f1937fc9b26855023d34981"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p95\\export\\envelope.10d",
+      "bytes": 144000,
+      "sha256": "71a86fb4a1436291d7c7d21902b22e3c71f76f2bf4ae8d29e6a9c72fbc3cc0fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p95\\export\\liver.10d",
+      "bytes": 45696,
+      "sha256": "1ff4b068925b254dbe60a4a0bb052b0b89f0671639f3c7390e7bd015087edef4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p50\\export\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "bf8b4b0d95190e37dbdb4192a1af07bf5df11504d500133a7ab55c8af0b30472"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p50\\export\\liver.10d",
+      "bytes": 45696,
+      "sha256": "97aa026a9d8284760e3d7f8bb1971ca9e4ea3141d57f19b2b36663a6a9fbb7d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p50\\export\\radial-depth-d20.10d",
+      "bytes": 42624,
+      "sha256": "61a00ab7b78e380d8954ac71844ea2f119619ddc9987159f4a8fdf2c540694b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p50\\export\\radial-depth-d50.10d",
+      "bytes": 42880,
+      "sha256": "32e01e522f98a7af7bcf72b2cf2b646f8a4d5ec3902f362240f2c77e319207a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p50\\export\\radial-depth-d80.10d",
+      "bytes": 42624,
+      "sha256": "c1bca498af1c529acb228db958754406528d90b7cb09913b5e2ecf6c31b630ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p05\\export\\envelope.10d",
+      "bytes": 145088,
+      "sha256": "efce929a07e782343cb6c2b9a9710e4c33be0b37ad84df5c1a15902a705342f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\women-20-29\\p05\\export\\liver.10d",
+      "bytes": 46784,
+      "sha256": "451cfe70cdb05c20196cd2f70240e21b2704e58c8a00f998376b39eb31d0555b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-12-13\\p95\\export\\envelope.10d",
+      "bytes": 144256,
+      "sha256": "98930014049989975ee87c794ad3ed3f6993fc9a0ed5f3f1fbe2cc11a2424d3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-12-13\\p95\\export\\liver.10d",
+      "bytes": 45440,
+      "sha256": "2b9f24b367df85ac5187eb1d24c6238dd2ff6166799f7e4ad467819be24c295f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-12-13\\p50\\export\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "56fee59e4bbbced6f9892f565edc6b4191bbd5461395d5fdd84f1ce360f60b06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-12-13\\p50\\export\\liver.10d",
+      "bytes": 46784,
+      "sha256": "95588603e73ea4dd854a3d542410d22b08825843298f77f4309dbdd7c99fd4c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-12-13\\p05\\export\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "5fc3f18d884aa70683c95dd1fb0e9e16e008b671ec7da1587939fda08ed194f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-12-13\\p05\\export\\liver.10d",
+      "bytes": 46272,
+      "sha256": "8764f4fcc3f4af15d2b9123a2aeabd1da567903f8de7306732f0ac7e68d3cf09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-06-07\\p95\\export\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "5ef548a95e0e4a2e902b3d655244dda40064cf04f5798a0f6be8d6a9602b09e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-06-07\\p95\\export\\liver.10d",
+      "bytes": 46016,
+      "sha256": "f2f7afaeec066a794714b8229f9202ee0c92d5b174e4def3d4e02e8b2d46fbe5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-06-07\\p50\\export\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "49e1812086d2315f954887e94a38679823c1f8809aec4d750ccaf04aa645ae58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-06-07\\p50\\export\\liver.10d",
+      "bytes": 45184,
+      "sha256": "8bb72c6fe17c72721d07bcc973502a43e81e64e481c461cd017d0e1bdd9a8420"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-06-07\\p05\\export\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "ca1d990eebfcd8602bf7980ea5847c84a21c4771b0907feecaf3c482712e68f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\registered-variants\\girls-06-07\\p05\\export\\liver.10d",
+      "bytes": 44928,
+      "sha256": "f19f6f139d00fd68af57744ade630e5cf91d45ea6924c635b1101744fc5183c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\exact-midsagittal\\export\\exact-midsagittal.10d",
+      "bytes": 87552,
+      "sha256": "acd4bd594f3fa444248caceecc7164c2a9a0c99e57468cb070167c0485ee5ed6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-c\\geometry\\export\\anatomy.10d",
+      "bytes": 144832,
+      "sha256": "2d113a49967ad72c106dee448e9cfab058a3400a8d3a9c7908315854a3dc411d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p95\\export\\envelope.10d",
+      "bytes": 312000,
+      "sha256": "b12f2b065ff0a7245dc6a8d36ffa65d7ccd10e2cd245d85162f985e4b5201372"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p95\\export\\liver.10d",
+      "bytes": 41664,
+      "sha256": "1066f06475cc5ab6b10a14b3da127eeb17a3281e3d2b1cfac768f36bb2538ba7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p50\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "df176a9f7a5c25d4d04942489ff5d5b4f934ceb1c645750aff3c1d7b3830e91f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p50\\export\\liver.10d",
+      "bytes": 41664,
+      "sha256": "0774f38f808368a33ed2904ee717e10e71d98356b12c2128aa669d9531b2e9e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p50\\export\\radial-depth-d20.10d",
+      "bytes": 41024,
+      "sha256": "84a03eb1b5059103ff8601c83ca3e33143f63b9fc4deefa1f9aae298a450df5b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p50\\export\\radial-depth-d50.10d",
+      "bytes": 42368,
+      "sha256": "2539beb1b87078217791a4201383a03fcfaf7b137ec733e5dceed9a7cc9da3e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p50\\export\\radial-depth-d80.10d",
+      "bytes": 42368,
+      "sha256": "1fd5ff1c6f5ef79f552d28687b70b80b91414e60793e6401308df31e6984c27c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p05\\export\\envelope.10d",
+      "bytes": 313088,
+      "sha256": "d564d1c6b3d47588e3f9209d677f056cfd12132796e9f9004e535ddbe136d6b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\women-20-29\\p05\\export\\liver.10d",
+      "bytes": 41984,
+      "sha256": "5b17502a41901ce7cb642157d5d6c053813e2995820c527d6f066b3d4323999f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-12-13\\p95\\export\\envelope.10d",
+      "bytes": 312256,
+      "sha256": "c9a71c93daf373529ede05dacded35eda3d1cb59258ddcebaae58a830b5c72ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-12-13\\p95\\export\\liver.10d",
+      "bytes": 41664,
+      "sha256": "142d0c37ed3bf50d6afb55439668d56a6d93865e53a3ea7a9cb0525e8ee8fcfe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-12-13\\p50\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "f246e43338b3afca4fc3855458bef24d2e466755c27305d76e3adc71beb2aac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-12-13\\p50\\export\\liver.10d",
+      "bytes": 41984,
+      "sha256": "7f293ab6ba299026b5ea8f547bd3c8dca9d2fa99b459fb0f5cd5e862f4b1e532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-12-13\\p05\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "9b5b2729e8e9693bc28fa5af6f8fc137ddfa1efa167e8c5c5413f15923864ad9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-12-13\\p05\\export\\liver.10d",
+      "bytes": 42240,
+      "sha256": "79b010b56af8192e2ae0a670a121af016c5bf9e745f4b3c53170536af0dec26c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-06-07\\p95\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "72f129adfb39d599bdb71782eacafb5426d9704bfbef66ae68dc0a372f9b7662"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-06-07\\p95\\export\\liver.10d",
+      "bytes": 42240,
+      "sha256": "a05cd7eb74313d023e24fcf70cc8e4f1b6d023d934459c91f0feebe229984c76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-06-07\\p50\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "33d065ac80ac29be151a63f0d6c712fae3fdfa944caf49c6b1f2e9ed1163fdc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-06-07\\p50\\export\\liver.10d",
+      "bytes": 43008,
+      "sha256": "8b1718ca436a2ae084d3c6007b1ac8b8075bcce16463d3191c0213aca5877bb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-06-07\\p05\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "edfc781a504a3a49fba3d8efd0619a7c98d3f6a61ead481db1a2856d3ca884a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\variants\\girls-06-07\\p05\\export\\liver.10d",
+      "bytes": 44096,
+      "sha256": "7fd5cd0c5e7bc5a079de741b92dbf4eca36b7d4183eef3aa51337c9cb40a8aa9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\sections-ssm\\reference-thoracoabdominal-calibration-lumen\\export\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.10d",
+      "bytes": 710720,
+      "sha256": "deabf0d6fb5c6c42c1367dd4387a2a98e6cac74bf92a6e85f63ef9137f2a308f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\sections-ssm\\reference-thoracoabdominal-calibration-lumen\\export\\reference-thoracoabdominal-calibration-lumen.10d",
+      "bytes": 706816,
+      "sha256": "26b78911011cc77b8779d3984a7a692d27ea5adcbec4b0235780b71970075cdc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\sections\\reference-craniospinal-calibration-lumen\\export\\reference-craniospinal-calibration-lumen.10d",
+      "bytes": 562816,
+      "sha256": "3ee69a48a27be0db1d09f66d54b225963ca6fd09a9868e21e252b9fb092b0ebb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p95\\export\\envelope.10d",
+      "bytes": 312000,
+      "sha256": "b12f2b065ff0a7245dc6a8d36ffa65d7ccd10e2cd245d85162f985e4b5201372"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p95\\export\\liver.10d",
+      "bytes": 45440,
+      "sha256": "9b4677fdca3f7471d5c2109ed074cbff49ad0c8e2ec3bd1ee68bb38d373ea509"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p50\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "df176a9f7a5c25d4d04942489ff5d5b4f934ceb1c645750aff3c1d7b3830e91f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p50\\export\\liver.10d",
+      "bytes": 46784,
+      "sha256": "809e174dda5747cd1f841a66cd07ed110819ef75814731b19f6e10d79884f66a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p50\\export\\radial-depth-d20.10d",
+      "bytes": 41024,
+      "sha256": "84a03eb1b5059103ff8601c83ca3e33143f63b9fc4deefa1f9aae298a450df5b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p50\\export\\radial-depth-d50.10d",
+      "bytes": 42368,
+      "sha256": "2539beb1b87078217791a4201383a03fcfaf7b137ec733e5dceed9a7cc9da3e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p50\\export\\radial-depth-d80.10d",
+      "bytes": 42368,
+      "sha256": "1fd5ff1c6f5ef79f552d28687b70b80b91414e60793e6401308df31e6984c27c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p05\\export\\envelope.10d",
+      "bytes": 313088,
+      "sha256": "d564d1c6b3d47588e3f9209d677f056cfd12132796e9f9004e535ddbe136d6b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\women-20-29\\p05\\export\\liver.10d",
+      "bytes": 46528,
+      "sha256": "c8b8c0ac035a7376642f4231fd82e71192e3211583086630d5cb6bbadc7491b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-12-13\\p95\\export\\envelope.10d",
+      "bytes": 312256,
+      "sha256": "c9a71c93daf373529ede05dacded35eda3d1cb59258ddcebaae58a830b5c72ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-12-13\\p95\\export\\liver.10d",
+      "bytes": 46784,
+      "sha256": "e3de95c1be47a56c09c5e846e097f33a98133a5468755ada4fe2c2352c49df5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-12-13\\p50\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "f246e43338b3afca4fc3855458bef24d2e466755c27305d76e3adc71beb2aac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-12-13\\p50\\export\\liver.10d",
+      "bytes": 46528,
+      "sha256": "9be081146b69d6417e5b3f29078125a36183153fd25823464e8dbb846446244b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-12-13\\p05\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "9b5b2729e8e9693bc28fa5af6f8fc137ddfa1efa167e8c5c5413f15923864ad9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-12-13\\p05\\export\\liver.10d",
+      "bytes": 46016,
+      "sha256": "1619e9ab92ab5bcbbd2d6d88ad81c74c98dd5635d00c22f8b41bf5ad52dee013"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-06-07\\p95\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "72f129adfb39d599bdb71782eacafb5426d9704bfbef66ae68dc0a372f9b7662"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-06-07\\p95\\export\\liver.10d",
+      "bytes": 46016,
+      "sha256": "0611c0e67c9a59910519100ab7023d9c7fb430e31bb60eef9fa324b826a717da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-06-07\\p50\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "33d065ac80ac29be151a63f0d6c712fae3fdfa944caf49c6b1f2e9ed1163fdc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-06-07\\p50\\export\\liver.10d",
+      "bytes": 44928,
+      "sha256": "76d7885320deb5baa092e767295fed406685d9b707cd695c32619cf09673fd6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-06-07\\p05\\export\\envelope.10d",
+      "bytes": 312832,
+      "sha256": "edfc781a504a3a49fba3d8efd0619a7c98d3f6a61ead481db1a2856d3ca884a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\registered-variants\\girls-06-07\\p05\\export\\liver.10d",
+      "bytes": 44928,
+      "sha256": "e4ce671158c97811cd2f7dc47235822af73fd2c3b49c3014ed4d5558e8b42d06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\geometry\\export\\anatomy.10d",
+      "bytes": 312832,
+      "sha256": "b4b9bb3979e3df5aa929fc8797696dfcb09281b89676c37f4b01189f40b97c51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\exact-midsagittal\\export\\exact-midsagittal.10d",
+      "bytes": 175296,
+      "sha256": "f4596aedcff1d2e57133b9300ab14e8757d3ad3f1bfc996115d4dbbba3df97cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-a\\geometry\\export\\anatomy.10d",
+      "bytes": 318912,
+      "sha256": "c53ae7ecae5f475274024182fe4fdf253e8d77372e50791fa7f5278ee42d93b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.10d",
+      "bytes": 542720,
+      "sha256": "52cf29d5ebcb7fa963b03e6e957ac30ec2bd4d703cbd9ca3f0022c97c0d6a22d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference-craniospinal-calibration-lumen.10d",
+      "bytes": 238464,
+      "sha256": "f6700d8a34179d365988998eb3a5fa4a5d56b85fa44df5c45b8bc93e0a1ce1e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference-thoracoabdominal-calibration-lumen.10d",
+      "bytes": 538816,
+      "sha256": "ae06d49ff0315f6a3b6a7f03fd35c1feda7fc7de9b3fa12d45b5fcdba52d4bb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\details\\exact-midsagittal.10d",
+      "bytes": 87552,
+      "sha256": "acd4bd594f3fa444248caceecc7164c2a9a0c99e57468cb070167c0485ee5ed6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\women-20-29\\p05\\envelope.10d",
+      "bytes": 145088,
+      "sha256": "efce929a07e782343cb6c2b9a9710e4c33be0b37ad84df5c1a15902a705342f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\women-20-29\\p05\\liver.10d",
+      "bytes": 46784,
+      "sha256": "451cfe70cdb05c20196cd2f70240e21b2704e58c8a00f998376b39eb31d0555b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\women-20-29\\p50\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "bf8b4b0d95190e37dbdb4192a1af07bf5df11504d500133a7ab55c8af0b30472"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\women-20-29\\p50\\liver.10d",
+      "bytes": 45696,
+      "sha256": "97aa026a9d8284760e3d7f8bb1971ca9e4ea3141d57f19b2b36663a6a9fbb7d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\women-20-29\\p50\\radial-depth-d20.10d",
+      "bytes": 42624,
+      "sha256": "61a00ab7b78e380d8954ac71844ea2f119619ddc9987159f4a8fdf2c540694b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\women-20-29\\p50\\radial-depth-d50.10d",
+      "bytes": 42880,
+      "sha256": "32e01e522f98a7af7bcf72b2cf2b646f8a4d5ec3902f362240f2c77e319207a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\women-20-29\\p50\\radial-depth-d80.10d",
+      "bytes": 42624,
+      "sha256": "c1bca498af1c529acb228db958754406528d90b7cb09913b5e2ecf6c31b630ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\women-20-29\\p95\\envelope.10d",
+      "bytes": 144000,
+      "sha256": "71a86fb4a1436291d7c7d21902b22e3c71f76f2bf4ae8d29e6a9c72fbc3cc0fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\women-20-29\\p95\\liver.10d",
+      "bytes": 45696,
+      "sha256": "1ff4b068925b254dbe60a4a0bb052b0b89f0671639f3c7390e7bd015087edef4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-12-13\\p05\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "5fc3f18d884aa70683c95dd1fb0e9e16e008b671ec7da1587939fda08ed194f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-12-13\\p05\\liver.10d",
+      "bytes": 46272,
+      "sha256": "8764f4fcc3f4af15d2b9123a2aeabd1da567903f8de7306732f0ac7e68d3cf09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-12-13\\p50\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "56fee59e4bbbced6f9892f565edc6b4191bbd5461395d5fdd84f1ce360f60b06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-12-13\\p50\\liver.10d",
+      "bytes": 46784,
+      "sha256": "95588603e73ea4dd854a3d542410d22b08825843298f77f4309dbdd7c99fd4c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-12-13\\p95\\envelope.10d",
+      "bytes": 144256,
+      "sha256": "98930014049989975ee87c794ad3ed3f6993fc9a0ed5f3f1fbe2cc11a2424d3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-12-13\\p95\\liver.10d",
+      "bytes": 45440,
+      "sha256": "2b9f24b367df85ac5187eb1d24c6238dd2ff6166799f7e4ad467819be24c295f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-06-07\\p05\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "ca1d990eebfcd8602bf7980ea5847c84a21c4771b0907feecaf3c482712e68f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-06-07\\p05\\liver.10d",
+      "bytes": 44928,
+      "sha256": "f19f6f139d00fd68af57744ade630e5cf91d45ea6924c635b1101744fc5183c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-06-07\\p50\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "49e1812086d2315f954887e94a38679823c1f8809aec4d750ccaf04aa645ae58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-06-07\\p50\\liver.10d",
+      "bytes": 45184,
+      "sha256": "8bb72c6fe17c72721d07bcc973502a43e81e64e481c461cd017d0e1bdd9a8420"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-06-07\\p95\\envelope.10d",
+      "bytes": 144832,
+      "sha256": "5ef548a95e0e4a2e902b3d655244dda40064cf04f5798a0f6be8d6a9602b09e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\reference\\girls-06-07\\p95\\liver.10d",
+      "bytes": 46016,
+      "sha256": "f2f7afaeec066a794714b8229f9202ee0c92d5b174e4def3d4e02e8b2d46fbe5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\element.q42",
+      "bytes": 13345,
+      "sha256": "bf155566a37e65845b5d7aee3a16e8d025ace7bcec9f697dc2f4b04cf9c04383"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.q42",
+      "bytes": 13345,
+      "sha256": "3bce58a5ff16c09e910cb68e0330b2e6c5ad555b74fd2ac7640c891573e98517"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\semantic-attempt\\element.q42",
+      "bytes": 13169,
+      "sha256": "9a2c093d6f944b4c1e37cfe61aea15595ebaee0b14b420fea586d71374d49375"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\semantic-attempt\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.q42",
+      "bytes": 13169,
+      "sha256": "64e46878f2a21339d8b84fb3a18cbd965cddf572a8b64cbac0d84a0dd71b652f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\element.q42",
+      "bytes": 13345,
+      "sha256": "bf155566a37e65845b5d7aee3a16e8d025ace7bcec9f697dc2f4b04cf9c04383"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.q42",
+      "bytes": 13345,
+      "sha256": "3bce58a5ff16c09e910cb68e0330b2e6c5ad555b74fd2ac7640c891573e98517"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\sections-local\\reference-craniospinal-calibration-lumen\\export\\sections\\coronal-allometric-variation.json",
+      "bytes": 1315,
+      "sha256": "bea411cd5bdf4ff4c47bdbeac64cdc8102d7a4af37b6f1b012c01e5cac75cf35"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-d\\sections\\reference-craniospinal-calibration-lumen\\export\\sections\\coronal-allometric-variation.json",
+      "bytes": 1313,
+      "sha256": "f2014a3f6e936584883c1e7511a837936e913718564226f5619a9a90e7be0901"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\native-b\\sections\\reference-craniospinal-calibration-lumen\\export\\sections\\coronal-allometric-variation.json",
+      "bytes": 985,
+      "sha256": "1acf5dcc664bf5a1a502eef654ef1c34bccdbfc78223e5dc8f0227ebbd65688f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1\\canonical\\strict\\export\\sections\\coronal-allometric-variation.json",
+      "bytes": 1315,
+      "sha256": "bea411cd5bdf4ff4c47bdbeac64cdc8102d7a4af37b6f1b012c01e5cac75cf35"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

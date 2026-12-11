@@ -1,0 +1,9 @@
+{
+  "job": "VAR-REFERENCE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The adult and developmental anthropometric fixture compares representative body measures on explicitly registered metric charts.",
+  "openScope": "Population representativeness, confidence bounds and patient-specific calibration remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave66\\var-reference-calibration-r1"
+}

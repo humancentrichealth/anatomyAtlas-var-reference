@@ -1,0 +1,28 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix hch: <https://humancentrichealth.org/ontology/anatomy#> .
+@prefix src-lic: <https://ns.webcivics.net/source-asset-licensing/> .
+
+<https://humancentrichealth.org/repo/anatomyAtlas-var-reference>
+    a hch:AnatomicalElementRepository ;
+    rdfs:label "anatomyAtlas-var-reference" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    src-lic:vibeScriptSha256 "00268b20cee90fc7daf22811d212af3fa5c2031e64ddd051436ddbe231140c2e"^^xsd:hexBinary ;
+    src-lic:vibeScriptSource "requires [capability(\"capability.invoke\")];\nlet e_var_reference_emf = capability.invoke(\"hypermedia.electromagnetics.compile_emf\", {\n    origin: [-0.81652, -2e-05, -0.79372],\n    voxel_size: 0.20413,\n    grid_dims: [1, 1, 1],\n    epoch_s: 1700000000.0,\n    constitutive: {\n        epsilon_r: 58.2,\n        mu_r: 1.0,\n        conductivity_s_per_m: 0.92,\n        model: \"Gabriel-Gabriel-4-Cole-Cole\",\n        label: \"human_gastrointestinal_mucosa_and_hepatobiliary_parenchyma\"\n    },\n    dipoles: [\n        {\n            position: [0.0, 0.8165, 0.0228],\n            current_dipole_moment_a_m: [0.0008, -0.0012, 0.0005],\n            carrier_hz: 0.05,\n            potential_v: 0.0006,\n            label: \"interstitial_cajal_enteric_slow_wave_dipole\"\n        }\n    ],\n    sources: [\n        { position: [0.0, 1.06145, 0.3494], e_amplitude: [0.45, 0.09, 0.05], wavelength_nm: 455.0, phase: 0.0, stokes: [0.14, 0.03, 0.01] },\n        { position: [0.0, 0.57155, 0.3494], e_amplitude: [0.40, 0.08, 0.04], wavelength_nm: 542.0, phase: 0.25, stokes: [0.12, 0.02, 0.01] },\n        { position: [0.24495, 0.8165, 0.26775], e_amplitude: [0.82, 0.11, 0.06], wavelength_nm: 810.0, phase: 0.50, stokes: [0.09, 0.01, 0.0] },\n        { position: [-0.24495, 0.8165, 0.26775], e_amplitude: [0.60, 0.09, 0.04], wavelength_nm: 1450.0, phase: 0.75, stokes: [0.05, 0.0, 0.0] }\n    ]\n});\nlet e_var_reference_ver = capability.invoke(\"hypermedia.electromagnetics.verify_emf\", { emf: e_var_reference_emf });\nlet e_var_reference_memf = capability.invoke(\"hypermedia.surface.bind_emf_material_10d\", {\n    material_id: 1,\n    emf_digest_blake3: e_var_reference_ver.index_digest_blake3,\n    validity_mask: 31,\n    epistemic_class: \"BIOPHYSICAL_PROSPECT\",\n    default_standpoint: \"HumanPhotopicD65\"\n});\nlet mut asset = { files: [ { key: \"var-reference-v4.emf\", resource: e_var_reference_emf }, { key: \"var-reference.memf\", resource: e_var_reference_memf.binding } ] };\n" ;
+    hch:hasPathologyVisualCueBinding <https://humancentrichealth.org/repo/anatomyAtlas-var-reference#dyad-cue> .
+
+<https://humancentrichealth.org/repo/anatomyAtlas-var-reference#dyad-cue>
+    a hch:PathologyDyadVisualCueBinding ;
+    hch:monitorsBiomarkerCodes "LOINC:4548-4,LOINC:3016-3,LOINC:6690-2" ;
+    hch:monitorsOntologyCodes "MONDO:0000001,HP:0000118" ;
+    hch:recommendedCutaway "midsagittal-personal-dyad-multiscale-inquiry" ;
+    hch:intrinsicRadialDepthRange "0.15..0.95" ;
+    hch:emfModulationMode "PhysiologicalEmfOverride8_Q42EMF64_v4" ;
+    hch:supportsEpistemicBadges "TierA_DirectlyMeasured,TierB_CohortCalibrated,TierC_LiteratureInquiry" ;
+    hch:sanctuaryCustodyRequired "true"^^xsd:boolean ;
+    hch:clinicalReleaseGate "held-pending-qualified-review" ;
+    hch:plainLanguageWhatItMeasures "Maps personal Sanctuary laboratory, biopsy, or imaging results onto the 7-layer (L0-L6) Biological Dyad." ;
+    hch:clinicianCoInquiryQuestion "Which physiological pathways and follow-up observations best clarify this longitudinal biomarker shift?" .

@@ -1,0 +1,38 @@
+requires [capability("capability.invoke")];
+let e_var_reference_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-0.81652, -2e-05, -0.79372],
+    voxel_size: 0.20413,
+    grid_dims: [1, 1, 1],
+    epoch_s: 1700000000.0,
+    constitutive: {
+        epsilon_r: 58.2,
+        mu_r: 1.0,
+        conductivity_s_per_m: 0.92,
+        model: "Gabriel-Gabriel-4-Cole-Cole",
+        label: "human_gastrointestinal_mucosa_and_hepatobiliary_parenchyma"
+    },
+    dipoles: [
+        {
+            position: [0.0, 0.8165, 0.0228],
+            current_dipole_moment_a_m: [0.0008, -0.0012, 0.0005],
+            carrier_hz: 0.05,
+            potential_v: 0.0006,
+            label: "interstitial_cajal_enteric_slow_wave_dipole"
+        }
+    ],
+    sources: [
+        { position: [0.0, 1.06145, 0.3494], e_amplitude: [0.45, 0.09, 0.05], wavelength_nm: 455.0, phase: 0.0, stokes: [0.14, 0.03, 0.01] },
+        { position: [0.0, 0.57155, 0.3494], e_amplitude: [0.40, 0.08, 0.04], wavelength_nm: 542.0, phase: 0.25, stokes: [0.12, 0.02, 0.01] },
+        { position: [0.24495, 0.8165, 0.26775], e_amplitude: [0.82, 0.11, 0.06], wavelength_nm: 810.0, phase: 0.50, stokes: [0.09, 0.01, 0.0] },
+        { position: [-0.24495, 0.8165, 0.26775], e_amplitude: [0.60, 0.09, 0.04], wavelength_nm: 1450.0, phase: 0.75, stokes: [0.05, 0.0, 0.0] }
+    ]
+});
+let e_var_reference_ver = capability.invoke("hypermedia.electromagnetics.verify_emf", { emf: e_var_reference_emf });
+let e_var_reference_memf = capability.invoke("hypermedia.surface.bind_emf_material_10d", {
+    material_id: 1,
+    emf_digest_blake3: e_var_reference_ver.index_digest_blake3,
+    validity_mask: 31,
+    epistemic_class: "BIOPHYSICAL_PROSPECT",
+    default_standpoint: "HumanPhotopicD65"
+});
+let mut asset = { files: [ { key: "var-reference-v4.emf", resource: e_var_reference_emf }, { key: "var-reference.memf", resource: e_var_reference_memf.binding } ] };

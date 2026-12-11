@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "adult_male_ecorche",
+  "tissue_profile": "muscular",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.5745,
+      0.3953,
+      0.3405
+    ],
+    "p10_srgb": [
+      0.3373,
+      0.1647,
+      0.1294
+    ],
+    "p90_srgb": [
+      0.7843,
+      0.6353,
+      0.5725
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.3408,
+    "deoxyhemoglobin_fraction": 0.0791,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0391,
+    "melanin_lipofuscin_fraction": 0.1489,
+    "water_collagen_scattering_fraction": 0.4887
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}

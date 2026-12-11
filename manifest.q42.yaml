@@ -1,0 +1,83 @@
+---
+"@context":
+  "@vocab": "https://qualiadb.org/schema/q42#"
+  hch: "https://humancentrichealth.org/ontology/anatomy#"
+  uberon: "http://purl.obolibrary.org/obo/UBERON_"
+  doid: "http://purl.obolibrary.org/obo/DOID_"
+  mondo: "http://purl.obolibrary.org/obo/MONDO_"
+  hp: "http://purl.obolibrary.org/obo/HP_"
+  dct: "http://purl.org/dc/terms/"
+"@id": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1"
+"@type":
+  - "HypermediaAssetManifest"
+  - "AnatomicalEmbodiment"
+  - "hch:ClinicalAtlasElement"
+schema_version: "yaml-ld-q42/v2"
+repository: "https://github.com/humancentrichealth/anatomyAtlas-var-reference"
+name: "anatomyAtlas-var-reference"
+slug: "var-reference"
+title: "VAR-REFERENCE: Biological reference variation"
+did: "did:q42:anatomy:var_reference"
+domain: "anatomy"
+system_group: "conditions-variants"
+epistemic_zone: "empirical"
+clinical_release_gate: "held-pending-qualified-review"
+embodiment_mode: "holographic_10d_v2"
+fiction: false
+quality_profile: "exhibit"
+dct:creator: "Timothy Charles Holborn"
+dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+modalities:
+  semantics_q42: "ontology/element.q42"
+  vibescript_source: "source/author.py"
+  holographic_10d: "dist/var-reference-emf.10d"
+  spectral_emf: "dist/var-reference-v4.emf"
+  volumetric_m64: "dist/var-reference.m64"
+  acoustic_qac: null
+colab_regeneration_recipe:
+  primary_3d_generator: "trellis2_multiview_to_3d"
+  surface_pbr_generator: "hunyuan3d_shape_and_pbr"
+  part_decomposition: "partcrafter_decompose_3d"
+  kinematic_rigging: "unirig_auto_skeleton"
+  seal_command: "synth convert-3d --quality-profile exhibit"
+pathology_extension_hooks:
+  interface_n3: "conditions/pathology-hooks.n3"
+  ontologies: ["DOID", "MONDO", "HP", "OAE", "CHEBI", "CL", "GO", "HGNC", "REACTOME", "SO"]
+  regimes:
+    - "adipose_retinacula_cutis_volume_density"
+    - "displace_only_cyst_stenosis_calculi"
+    - "doid_hp_authorized_neoplasm"
+    - "zero_mesh_2d_reaction_diffusion_emf"
+multiscale_strata:
+  L0_Continuum: "sdfb_narrow_band_and_m64_physiological_field"
+  L1_RigidArticulated: "skl2_kinematic_joint_and_retinaculum_rig"
+  L2_SoftBodyFluid: "xpbd_visceral_compliance_and_hemodynamic_lumen"
+  L3_MolecularChemical: "chebi_metabolite_and_extracellular_matrix_composition"
+  L4_CellularBiological: "cl_histological_laminae_and_parenchymal_tissue_depth"
+  L5_EcologicalGeomorphic: "sanctuary_environmental_and_allometric_cohort_context"
+  L6_QuantumPhysics: "L6QuantumPhysics_emf_biophotonic_and_spin_relaxation_basis"
+emf_surface_binding:
+  container_magic: "Q42EMF64"
+  container_version: 4
+  mat4_companion_sidecar: "dist/var-reference.memf"
+  emf_blake3_256: "0042a17a9b763d24481d3b9b4dd3e540f174f40cf705a45760018048a741e44b"
+  epistemic_class: "BIOPHYSICAL_PROSPECT"
+  band_validity_mask: "0x001F"
+  rgba_surface_reading_stripped: true
+unified_hmc: "dist/var-reference.hmc"
+pathology_dyad_cue_binding:
+  cues_q42: "ontology/pathology-cues.q42"
+  hooks_n3: "conditions/pathology-hooks.n3"
+  emf_slice_preview: "previews/var-reference-emf-slice.png"
+  supports_user_pathology_inputs: true
+  sanctuary_custody_only: true
+hero_3d_v2_upgrade:
+  generator_model: "tencent/Hunyuan3D-2.1"
+  archetype_slug: "adult_male_ecorche"
+  chirality: "canonical"
+  octree_resolution: 512
+  emf_10d: "dist/var-reference-hero-v2-emf.10d"
+  ovoxel_sidecar: "dist/var-reference-hero-v2.ovoxel.json"
+  chromophore_sidecar: "dist/var-reference-hero-v2.emf_chromophores.json"
+  unified_hmc_v2: "dist/var-reference-hero-v2.hmc"
+  surface_rgba_sections: 0

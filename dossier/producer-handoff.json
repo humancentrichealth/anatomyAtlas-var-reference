@@ -1,0 +1,1288 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "wave": 66,
+  "job": "VAR-REFERENCE",
+  "jobIds": [
+    "VAR-REFERENCE"
+  ],
+  "assetId": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1",
+  "canonicalRoot": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical",
+  "packageRoot": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1",
+  "candidateRun": "native-d",
+  "producer": "w66-p6-var-reference-calibration",
+  "inspect10d": {
+    "has_holo": true,
+    "has_sdfb": true,
+    "has_cbld": true,
+    "has_aref": false,
+    "has_skl2": true,
+    "mesh_triangle_count": 14944,
+    "mesh_vertex_count": 7478,
+    "fieldKinds": [
+      "0x304",
+      "0x305",
+      "0x306",
+      "0x307"
+    ],
+    "sectionKinds": [
+      "0x01",
+      "0x07",
+      "0x08",
+      "0x0f",
+      "0x10",
+      "0x12",
+      "0x18"
+    ]
+  },
+  "reopenMatch": true,
+  "cavityIriGate": {
+    "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "pass": true,
+    "geometryPass": true,
+    "numericRosterPass": true,
+    "approvedScopePass": true,
+    "primaryFullCavityIris": {
+      "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-thoracoabdominal-calibration-lumen": true,
+      "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-craniospinal-calibration-lumen": true
+    },
+    "skl2Children": {
+      "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-thoracoabdominal-calibration-lumen": {
+        "index": 1,
+        "parent": 0,
+        "identityHex": "014dffbb0cb6efef"
+      },
+      "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-craniospinal-calibration-lumen": {
+        "index": 2,
+        "parent": 0,
+        "identityHex": "0c076eebf1b34b0d"
+      }
+    },
+    "jointCount": 7,
+    "sections": {
+      "parasagittal-thoracoabdominal-envelope": {
+        "assembly_key": null,
+        "cut_wall_triangles": 8794,
+        "leaf_occurrences": [],
+        "leaf_slots": [],
+        "lumen_triangles": 1092,
+        "pick_groups": [
+          {
+            "first_index": 0,
+            "index_count": 268944,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-axial-body-envelope",
+            "semantic_id_hex": "0accb34314ce9a7e",
+            "surface_region": 0
+          },
+          {
+            "first_index": 268944,
+            "index_count": 26382,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-axial-body-envelope",
+            "semantic_id_hex": "0accb34314ce9a7e",
+            "surface_region": 1
+          },
+          {
+            "first_index": 295326,
+            "index_count": 3276,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-thoracoabdominal-calibration-lumen",
+            "semantic_id_hex": "014dffbb0cb6efef",
+            "surface_region": 2
+          }
+        ],
+        "plane_abcd": [
+          1.0,
+          0.0,
+          0.0,
+          -0.081
+        ],
+        "schema": "qualia.sdfb-cutaway/v1",
+        "slab_thickness_m": 0.0,
+        "source_kind": "10d",
+        "source_sha256": "ae06d49ff0315f6a3b6a7f03fd35c1feda7fc7de9b3fa12d45b5fcdba52d4bb5",
+        "triangle_count": 99534,
+        "vertex_count": 50794,
+        "geometryGate": true,
+        "sourceShaBound": true,
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference-thoracoabdominal-calibration-lumen.10d",
+          "sha256": "ae06d49ff0315f6a3b6a7f03fd35c1feda7fc7de9b3fa12d45b5fcdba52d4bb5",
+          "bytes": 538816
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/sections/parasagittal-thoracoabdominal-envelope.json",
+          "sha256": "5d2a23b316137be850c8d847cc5ae01a596b5a7472caf841d5d3616bdf0c0aa1",
+          "bytes": 1323
+        },
+        "displayLabel": "Parasagittal thoracoabdominal percentile envelope",
+        "rosterPlane": "midsagittal-percentile-envelope",
+        "angleDegrees": 0,
+        "offsetM": 0.081,
+        "reason": "Original midsagittal plane intersects both cavities. A parallel +81 mm left offset passes within the thoracoabdominal fixture beyond the cranium calibration width."
+      },
+      "coronal-allometric-variation": {
+        "assembly_key": null,
+        "cut_wall_triangles": 5200,
+        "leaf_occurrences": [],
+        "leaf_slots": [],
+        "lumen_triangles": 1280,
+        "pick_groups": [
+          {
+            "first_index": 0,
+            "index_count": 42774,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-axial-body-envelope",
+            "semantic_id_hex": "0accb34314ce9a7e",
+            "surface_region": 0
+          },
+          {
+            "first_index": 42774,
+            "index_count": 15600,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-axial-body-envelope",
+            "semantic_id_hex": "0accb34314ce9a7e",
+            "surface_region": 1
+          },
+          {
+            "first_index": 58374,
+            "index_count": 3840,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-craniospinal-calibration-lumen",
+            "semantic_id_hex": "0c076eebf1b34b0d",
+            "surface_region": 2
+          }
+        ],
+        "plane_abcd": [
+          0.0,
+          0.0,
+          1.0,
+          0.057
+        ],
+        "schema": "qualia.sdfb-cutaway/v1",
+        "slab_thickness_m": 0.0,
+        "source_kind": "10d",
+        "source_sha256": "f6700d8a34179d365988998eb3a5fa4a5d56b85fa44df5c45b8bc93e0a1ce1e1",
+        "triangle_count": 20738,
+        "vertex_count": 11216,
+        "geometryGate": true,
+        "sourceShaBound": true,
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference-craniospinal-calibration-lumen.10d",
+          "sha256": "f6700d8a34179d365988998eb3a5fa4a5d56b85fa44df5c45b8bc93e0a1ce1e1",
+          "bytes": 238464
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/sections/coronal-allometric-variation.json",
+          "sha256": "bea411cd5bdf4ff4c47bdbeac64cdc8102d7a4af37b6f1b012c01e5cac75cf35",
+          "bytes": 1315
+        },
+        "displayLabel": "Coronal craniospinal allometric variation",
+        "rosterPlane": "coronal-allometric-variation",
+        "angleDegrees": 0,
+        "offsetM": -0.057,
+        "reason": "Posterior coronal station Z=-57 mm intersects the continuous craniospinal fixture and clears the anterior thoracoabdominal fixture."
+      },
+      "axial-trunk-reference": {
+        "assembly_key": null,
+        "cut_wall_triangles": 7584,
+        "leaf_occurrences": [],
+        "leaf_slots": [],
+        "lumen_triangles": 4526,
+        "pick_groups": [
+          {
+            "first_index": 0,
+            "index_count": 189723,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-axial-body-envelope",
+            "semantic_id_hex": "0accb34314ce9a7e",
+            "surface_region": 0
+          },
+          {
+            "first_index": 189723,
+            "index_count": 22752,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-axial-body-envelope",
+            "semantic_id_hex": "0accb34314ce9a7e",
+            "surface_region": 1
+          },
+          {
+            "first_index": 212475,
+            "index_count": 13578,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2:r1#reference-thoracoabdominal-calibration-lumen",
+            "semantic_id_hex": "014dffbb0cb6efef",
+            "surface_region": 2
+          }
+        ],
+        "plane_abcd": [
+          0.0,
+          1.0,
+          0.0,
+          -1.0941100000000001
+        ],
+        "schema": "qualia.sdfb-cutaway/v1",
+        "slab_thickness_m": 0.0,
+        "source_kind": "10d",
+        "source_sha256": "ae06d49ff0315f6a3b6a7f03fd35c1feda7fc7de9b3fa12d45b5fcdba52d4bb5",
+        "triangle_count": 75351,
+        "vertex_count": 38690,
+        "geometryGate": true,
+        "sourceShaBound": true,
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference-thoracoabdominal-calibration-lumen.10d",
+          "sha256": "ae06d49ff0315f6a3b6a7f03fd35c1feda7fc7de9b3fa12d45b5fcdba52d4bb5",
+          "bytes": 538816
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/sections/axial-trunk-reference.json",
+          "sha256": "5c5e731ebbd4918a70a85382178fd250b2e17787aa125cd22156e4d38b45629f",
+          "bytes": 1337
+        },
+        "displayLabel": "Axial trunk reference",
+        "rosterPlane": "axial-trunk-reference",
+        "angleDegrees": 0,
+        "offsetM": 1.0941100000000001,
+        "reason": "Y=67% of adult median stature, below the modeled craniospinal calibration fixture."
+      }
+    }
+  },
+  "sameWallMesh": false,
+  "localSecondaryRegistration": {
+    "fullPrimary": {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.10d",
+      "sha256": "52cf29d5ebcb7fa963b03e6e957ac30ec2bd4d703cbd9ca3f0022c97c0d6a22d",
+      "bytes": 542720
+    },
+    "localSecondary": {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference-craniospinal-calibration-lumen.10d",
+      "sha256": "f6700d8a34179d365988998eb3a5fa4a5d56b85fa44df5c45b8bc93e0a1ce1e1",
+      "bytes": 238464
+    },
+    "nativeCropWorldY_M": 1.289,
+    "registeredVerticesAboveCrop": 2947,
+    "maximumAxisDiscrepancyM": 1.43414768991601e-05,
+    "quantizationToleranceM": 7e-05,
+    "nativeTopology": {
+      "triangles": 6144,
+      "boundsM": [
+        [
+          -0.15819433331489563,
+          1.2890000343322754,
+          -0.10523706674575806
+        ],
+        [
+          0.15819433331489563,
+          1.6330000162124634,
+          0.11949681490659714
+        ]
+      ],
+      "degenerate": 0,
+      "components": [
+        {
+          "vertices": 1602,
+          "boundsM": [
+            [
+              -0.15819433331489563,
+              1.2890000343322754,
+              -0.10523706674575806
+            ],
+            [
+              0.15819433331489563,
+              1.6330000162124634,
+              0.11949681490659714
+            ]
+          ],
+          "signedVolumeMm3": 5761703.2115880875,
+          "boundaryEdges": 0,
+          "nonmanifoldEdges": 0,
+          "inconsistentWindingEdges": 0
+        },
+        {
+          "vertices": 1474,
+          "boundsM": [
+            [
+              -0.052205216244773756,
+              1.3276281851929803,
+              -0.07987456138677707
+            ],
+            [
+              0.05379355638853206,
+              1.578131139877778,
+              0.040998557717246975
+            ]
+          ],
+          "signedVolumeMm3": -993465.5132017622,
+          "boundaryEdges": 0,
+          "nonmanifoldEdges": 0,
+          "inconsistentWindingEdges": 0
+        }
+      ],
+      "defectiveEdges": [],
+      "passClosed": true
+    },
+    "fullCraniospinalContour": {
+      "centroidM": [
+        -0.0006134122783756869,
+        1.505291866319617,
+        -0.057
+      ],
+      "areaMm2": 7349.5947087959
+    },
+    "localCraniospinalContour": {
+      "centroidM": [
+        -0.0006131628448534831,
+        1.505288774014622,
+        -0.057
+      ],
+      "areaMm2": 7350.3101883807
+    },
+    "relativeContourArea": 1.000097349529212,
+    "contourCentroidDifferenceM": 3.0923049951780968e-06,
+    "method": "Native same-frame bisect below the complete craniospinal wall, followed by vertex weld. Original and local cutter mesh coordinates and coronal contours agree within quantization."
+  },
+  "modelValidationStatus": "pass",
+  "nativeVerificationStatus": "pass",
+  "adjudication": "Rule 9a: the exact midsagittal mesh plane includes both calibration cavities. The parallel parasagittal thoracoabdominal pick plane isolates only its prescribed target. Coronal and axial orientations are preserved. Rule 9b: the secondary 48-cell coronal field is sampled from a same-frame head/neck-only shell. It preserves the complete craniospinal fixture and removes lower-body extent below Y=1.289 m.",
+  "synth": {
+    "path": "C:/github/synth/target-prod/debug/synth.exe",
+    "sha256": "8f482ddbda9bf10644d927b88e6f6a25159f6f4ace2f8bcd087a06382a177e04",
+    "bytes": 80540672
+  },
+  "scopeObservations": {
+    "sectionGeometry": {
+      "midsagittal-percentile-envelope": [
+        {
+          "centroidM": [
+            -0.0,
+            1.090125410510897,
+            0.025854525623186294
+          ],
+          "areaMm2": 39655.61486896025
+        },
+        {
+          "centroidM": [
+            -0.0,
+            1.4854602860585182,
+            -0.022470561861451417
+          ],
+          "areaMm2": 16317.110607396151
+        }
+      ],
+      "parasagittal-thoracoabdominal-envelope": [
+        {
+          "centroidM": [
+            0.081,
+            1.1095876830226636,
+            0.02609974200015398
+          ],
+          "areaMm2": 20851.834648349402
+        }
+      ],
+      "coronal-allometric-variation": [
+        {
+          "centroidM": [
+            -0.0006134122783756869,
+            1.505291866319617,
+            -0.057
+          ],
+          "areaMm2": 7349.5947087959
+        }
+      ],
+      "axial-trunk-reference": [
+        {
+          "centroidM": [
+            4.820590663257731e-07,
+            1.0941100000000001,
+            0.025999985202319907
+          ],
+          "areaMm2": 22405.26547887935
+        }
+      ]
+    },
+    "nineNativeFixtures": {
+      "girls-06-07": [
+        {
+          "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+          "license": "CC BY-NC-ND 4.0",
+          "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "cohort": "girls-06-07",
+          "stats": {
+            "statureM": 1.131,
+            "waistM": 0.495,
+            "massKg": 18.0,
+            "ages": [
+              6,
+              7
+            ],
+            "headFraction": 0.182,
+            "crotchFraction": 0.475,
+            "bsaM2": 0.7519973404208289,
+            "staturePercentile": 5,
+            "liverMl": 533.4605218051894
+          },
+          "envelope": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-06-07/p05/export/envelope.10d",
+            "sha256": "ca1d990eebfcd8602bf7980ea5847c84a21c4771b0907feecaf3c482712e68f2",
+            "bytes": 144832
+          },
+          "liver": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-06-07/p05/export/liver.10d",
+            "sha256": "f19f6f139d00fd68af57744ade630e5cf91d45ea6924c635b1101744fc5183c9",
+            "bytes": 44928
+          },
+          "observedNativeStatureM": 1.13100004196167,
+          "observedNativeWaistM": 0.49500230397995415,
+          "observedNativeLiverMl": 533.4588195921214,
+          "closedEnvelopeAndLiver": true,
+          "liverRegistration": {
+            "registeredVertices": 1802,
+            "nativeLiverVertices": 1802,
+            "minimumDirectionalClearanceM": 0.01136074,
+            "method": "Positive-Z ray containment with the calibrated thoracoabdominal cavity native faces at each cast vertex."
+          },
+          "outerAndTwoNegativeCavityVolumesMm3": [
+            16219493.969668945,
+            -1863409.1664836814,
+            -710647.1272935566
+          ]
+        },
+        {
+          "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+          "license": "CC BY-NC-ND 4.0",
+          "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "cohort": "girls-06-07",
+          "stats": {
+            "statureM": 1.222,
+            "waistM": 0.573,
+            "massKg": 24.5,
+            "ages": [
+              6,
+              7
+            ],
+            "headFraction": 0.182,
+            "crotchFraction": 0.475,
+            "bsaM2": 0.9119423714735975,
+            "staturePercentile": 50,
+            "liverMl": 646.4137027346545
+          },
+          "envelope": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-06-07/p50/export/envelope.10d",
+            "sha256": "49e1812086d2315f954887e94a38679823c1f8809aec4d750ccaf04aa645ae58",
+            "bytes": 144832
+          },
+          "liver": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-06-07/p50/export/liver.10d",
+            "sha256": "8bb72c6fe17c72721d07bcc973502a43e81e64e481c461cd017d0e1bdd9a8420",
+            "bytes": 45184
+          },
+          "observedNativeStatureM": 1.222000002861023,
+          "observedNativeWaistM": 0.5730049393276598,
+          "observedNativeLiverMl": 646.4116985315349,
+          "closedEnvelopeAndLiver": true,
+          "liverRegistration": {
+            "registeredVertices": 1802,
+            "nativeLiverVertices": 1802,
+            "minimumDirectionalClearanceM": 0.01578459,
+            "method": "Positive-Z ray containment with the calibrated thoracoabdominal cavity native faces at each cast vertex."
+          },
+          "outerAndTwoNegativeCavityVolumesMm3": [
+            21810033.42874759,
+            -2611496.2689688713,
+            -896352.0060674356
+          ]
+        },
+        {
+          "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+          "license": "CC BY-NC-ND 4.0",
+          "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "cohort": "girls-06-07",
+          "stats": {
+            "statureM": 1.343,
+            "waistM": 0.784,
+            "massKg": 40.2,
+            "ages": [
+              6,
+              7
+            ],
+            "headFraction": 0.182,
+            "crotchFraction": 0.475,
+            "bsaM2": 1.2246155859425167,
+            "staturePercentile": 95,
+            "liverMl": 867.2235267926053
+          },
+          "envelope": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-06-07/p95/export/envelope.10d",
+            "sha256": "5ef548a95e0e4a2e902b3d655244dda40064cf04f5798a0f6be8d6a9602b09e6",
+            "bytes": 144832
+          },
+          "liver": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-06-07/p95/export/liver.10d",
+            "sha256": "f2f7afaeec066a794714b8229f9202ee0c92d5b174e4def3d4e02e8b2d46fbe5",
+            "bytes": 46016
+          },
+          "observedNativeStatureM": 1.343000054359436,
+          "observedNativeWaistM": 0.7840018769763921,
+          "observedNativeLiverMl": 867.2197548576826,
+          "closedEnvelopeAndLiver": true,
+          "liverRegistration": {
+            "registeredVertices": 1802,
+            "nativeLiverVertices": 1802,
+            "minimumDirectionalClearanceM": 0.02403823,
+            "method": "Positive-Z ray containment with the calibrated thoracoabdominal cavity native faces at each cast vertex."
+          },
+          "outerAndTwoNegativeCavityVolumesMm3": [
+            34855472.07656118,
+            -4344504.349943902,
+            -1189852.6975037595
+          ]
+        }
+      ],
+      "girls-12-13": [
+        {
+          "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+          "license": "CC BY-NC-ND 4.0",
+          "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "cohort": "girls-12-13",
+          "stats": {
+            "statureM": 1.422,
+            "waistM": 0.625,
+            "massKg": 36.6,
+            "ages": [
+              12,
+              13
+            ],
+            "headFraction": 0.155,
+            "crotchFraction": 0.486,
+            "bsaM2": 1.2023726543796645,
+            "staturePercentile": 5,
+            "liverMl": 851.515568522919
+          },
+          "envelope": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-12-13/p05/export/envelope.10d",
+            "sha256": "5fc3f18d884aa70683c95dd1fb0e9e16e008b671ec7da1587939fda08ed194f0",
+            "bytes": 144832
+          },
+          "liver": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-12-13/p05/export/liver.10d",
+            "sha256": "8764f4fcc3f4af15d2b9123a2aeabd1da567903f8de7306732f0ac7e68d3cf09",
+            "bytes": 46272
+          },
+          "observedNativeStatureM": 1.4220000505447388,
+          "observedNativeWaistM": 0.6250003423561882,
+          "observedNativeLiverMl": 851.5126105332624,
+          "closedEnvelopeAndLiver": true,
+          "liverRegistration": {
+            "registeredVertices": 1802,
+            "nativeLiverVertices": 1802,
+            "minimumDirectionalClearanceM": 0.01820097,
+            "method": "Positive-Z ray containment with the calibrated thoracoabdominal cavity native faces at each cast vertex."
+          },
+          "outerAndTwoNegativeCavityVolumesMm3": [
+            30815347.122192714,
+            -3612280.489298724,
+            -880030.462651537
+          ]
+        },
+        {
+          "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+          "license": "CC BY-NC-ND 4.0",
+          "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "cohort": "girls-12-13",
+          "stats": {
+            "statureM": 1.572,
+            "waistM": 0.749,
+            "massKg": 52.3,
+            "ages": [
+              12,
+              13
+            ],
+            "headFraction": 0.155,
+            "crotchFraction": 0.486,
+            "bsaM2": 1.511213640312536,
+            "staturePercentile": 50,
+            "liverMl": 1069.619072788713
+          },
+          "envelope": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-12-13/p50/export/envelope.10d",
+            "sha256": "56fee59e4bbbced6f9892f565edc6b4191bbd5461395d5fdd84f1ce360f60b06",
+            "bytes": 144832
+          },
+          "liver": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-12-13/p50/export/liver.10d",
+            "sha256": "95588603e73ea4dd854a3d542410d22b08825843298f77f4309dbdd7c99fd4c4",
+            "bytes": 46784
+          },
+          "observedNativeStatureM": 1.5720000267028809,
+          "observedNativeWaistM": 0.7490075690052796,
+          "observedNativeLiverMl": 1069.6151893853314,
+          "closedEnvelopeAndLiver": true,
+          "liverRegistration": {
+            "registeredVertices": 1802,
+            "nativeLiverVertices": 1802,
+            "minimumDirectionalClearanceM": 0.02589269,
+            "method": "Positive-Z ray containment with the calibrated thoracoabdominal cavity native faces at each cast vertex."
+          },
+          "outerAndTwoNegativeCavityVolumesMm3": [
+            45297327.67757776,
+            -5559468.949244688,
+            -1188934.1063587822
+          ]
+        },
+        {
+          "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+          "license": "CC BY-NC-ND 4.0",
+          "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "cohort": "girls-12-13",
+          "stats": {
+            "statureM": 1.666,
+            "waistM": 0.973,
+            "massKg": 81.4,
+            "ages": [
+              12,
+              13
+            ],
+            "headFraction": 0.155,
+            "crotchFraction": 0.486,
+            "bsaM2": 1.9408789532351345,
+            "staturePercentile": 95,
+            "liverMl": 1373.0487167746521
+          },
+          "envelope": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-12-13/p95/export/envelope.10d",
+            "sha256": "98930014049989975ee87c794ad3ed3f6993fc9a0ed5f3f1fbe2cc11a2424d3c",
+            "bytes": 144256
+          },
+          "liver": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-12-13/p95/export/liver.10d",
+            "sha256": "2b9f24b367df85ac5187eb1d24c6238dd2ff6166799f7e4ad467819be24c295f",
+            "bytes": 45440
+          },
+          "observedNativeStatureM": 1.6660000085830688,
+          "observedNativeWaistM": 0.973002876131344,
+          "observedNativeLiverMl": 1373.0445810842332,
+          "closedEnvelopeAndLiver": true,
+          "liverRegistration": {
+            "registeredVertices": 1802,
+            "nativeLiverVertices": 1802,
+            "minimumDirectionalClearanceM": 0.03276499,
+            "method": "Positive-Z ray containment with the calibrated thoracoabdominal cavity native faces at each cast vertex."
+          },
+          "outerAndTwoNegativeCavityVolumesMm3": [
+            64047952.55874861,
+            -7989414.38241935,
+            -1415217.3433345326
+          ]
+        }
+      ],
+      "women-20-29": [
+        {
+          "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+          "license": "CC BY-NC-ND 4.0",
+          "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "cohort": "women-20-29",
+          "stats": {
+            "statureM": 1.532,
+            "waistM": 0.685,
+            "massKg": 47.6,
+            "ages": [
+              20,
+              29
+            ],
+            "headFraction": 0.14,
+            "crotchFraction": 0.496,
+            "bsaM2": 1.4232513637599102,
+            "staturePercentile": 5,
+            "liverMl": 1007.5001130872487
+          },
+          "envelope": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/women-20-29/p05/export/envelope.10d",
+            "sha256": "efce929a07e782343cb6c2b9a9710e4c33be0b37ad84df5c1a15902a705342f6",
+            "bytes": 145088
+          },
+          "liver": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/women-20-29/p05/export/liver.10d",
+            "sha256": "451cfe70cdb05c20196cd2f70240e21b2704e58c8a00f998376b39eb31d0555b",
+            "bytes": 46784
+          },
+          "observedNativeStatureM": 1.531999945640564,
+          "observedNativeWaistM": 0.6850053205579911,
+          "observedNativeLiverMl": 1007.4958031240634,
+          "closedEnvelopeAndLiver": true,
+          "liverRegistration": {
+            "registeredVertices": 1802,
+            "nativeLiverVertices": 1802,
+            "minimumDirectionalClearanceM": 0.01992781,
+            "method": "Positive-Z ray containment with the calibrated thoracoabdominal cavity native faces at each cast vertex."
+          },
+          "outerAndTwoNegativeCavityVolumesMm3": [
+            36984053.32001725,
+            -4394062.948004915,
+            -820255.5417309954
+          ]
+        },
+        {
+          "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+          "license": "CC BY-NC-ND 4.0",
+          "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "cohort": "women-20-29",
+          "stats": {
+            "statureM": 1.633,
+            "waistM": 0.853,
+            "massKg": 68.9,
+            "ages": [
+              20,
+              29
+            ],
+            "headFraction": 0.14,
+            "crotchFraction": 0.496,
+            "bsaM2": 1.7678745870551895,
+            "staturePercentile": 50,
+            "liverMl": 1250.873033378375
+          },
+          "envelope": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/women-20-29/p50/export/envelope.10d",
+            "sha256": "bf8b4b0d95190e37dbdb4192a1af07bf5df11504d500133a7ab55c8af0b30472",
+            "bytes": 144832
+          },
+          "liver": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/women-20-29/p50/export/liver.10d",
+            "sha256": "97aa026a9d8284760e3d7f8bb1971ca9e4ea3141d57f19b2b36663a6a9fbb7d5",
+            "bytes": 45696
+          },
+          "observedNativeStatureM": 1.6330000162124634,
+          "observedNativeWaistM": 0.8529977467005286,
+          "observedNativeLiverMl": 1250.8688950348267,
+          "closedEnvelopeAndLiver": true,
+          "liverRegistration": {
+            "registeredVertices": 1802,
+            "nativeLiverVertices": 1802,
+            "minimumDirectionalClearanceM": 0.02598863,
+            "method": "Positive-Z ray containment with the calibrated thoracoabdominal cavity native faces at each cast vertex."
+          },
+          "outerAndTwoNegativeCavityVolumesMm3": [
+            50699729.086081624,
+            -6232097.21822603,
+            -993416.9024783709
+          ]
+        },
+        {
+          "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+          "license": "CC BY-NC-ND 4.0",
+          "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "cohort": "women-20-29",
+          "stats": {
+            "statureM": 1.746,
+            "waistM": 1.273,
+            "massKg": 121.3,
+            "ages": [
+              20,
+              29
+            ],
+            "headFraction": 0.14,
+            "crotchFraction": 0.496,
+            "bsaM2": 2.4254999484642337,
+            "staturePercentile": 95,
+            "liverMl": 1715.288063605442
+          },
+          "envelope": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/women-20-29/p95/export/envelope.10d",
+            "sha256": "71a86fb4a1436291d7c7d21902b22e3c71f76f2bf4ae8d29e6a9c72fbc3cc0fb",
+            "bytes": 144000
+          },
+          "liver": {
+            "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/women-20-29/p95/export/liver.10d",
+            "sha256": "1ff4b068925b254dbe60a4a0bb052b0b89f0671639f3c7390e7bd015087edef4",
+            "bytes": 45696
+          },
+          "observedNativeStatureM": 1.746000051498413,
+          "observedNativeWaistM": 1.2729955902359933,
+          "observedNativeLiverMl": 1715.280739274804,
+          "closedEnvelopeAndLiver": true,
+          "liverRegistration": {
+            "registeredVertices": 1802,
+            "nativeLiverVertices": 1802,
+            "minimumDirectionalClearanceM": 0.03654468,
+            "method": "Positive-Z ray containment with the calibrated thoracoabdominal cavity native faces at each cast vertex."
+          },
+          "outerAndTwoNegativeCavityVolumesMm3": [
+            83772765.40338625,
+            -10162529.626641132,
+            -1214243.9804315458
+          ]
+        }
+      ]
+    },
+    "liverAllometry": "Nine native volume-matched supplemental casts inside matching thoracoabdominal fixtures. Area and volume are model geometry, with BSA reference inputs from independent marginal survey rows.",
+    "percentileContinuity": "Piecewise-linear continuous percentile interpolation at fixed age-band stratum; 181 evaluations per stratum. Cohort transition is outside the model.",
+    "depthCalibration": "Three registered adult median iso-coordinate surfaces supplement a continuously defined analytic trunk depth map.",
+    "nativeScalingRig": {
+      "jointCount": 7,
+      "ssmHeaders": 1,
+      "ssmModes": 2,
+      "scope": "SKL2 calibration anchors and two bounded modeled scaling channels. The authoring law samples arbitrary percentiles; packaged surfaces are explicit native fixtures."
+    },
+    "visual": "Native front, side and oblique renderings show calf, knee, upper thigh, hip, abdomen, chest, shoulder, neck and cranial envelope. Mild tessellation faceting near the neck has no effect on surveyed calibration anchors."
+  },
+  "openScope": [
+    "Weighted U.S. female NHANES marginal stature, waist and mass percentiles define nine independent reference fixtures. Pairing equal marginal ranks yields synthetic silhouettes; the joint population distribution and patient geometry are unknown. The head-to-foot axial envelope omits arms and uses authored proportions for cranial, neck, chest, pelvic and leg landmarks. Local cavity boundaries are regional calibration fixtures, with cervical and upper thoracic spinal extent. Native liver cast volumes are fitted to the Urata standard-liver-volume prediction, an allometric illustration of a Japanese clinical regression applied to synthetic U.S. inputs. These volumes have no independent population percentile claim. Continuous radial coordinates are defined from inner calibration interface to external surface in the trunk, separate from histological tissue depths.",
+    "No clinical eligibility, population-enclosure coverage or physiologic validation is inferred."
+  ],
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/author.py",
+      "sha256": "a2728f9f34026095dba09fd22ad4b8c7114b8d89ab9e3a5421a0f52375bb02f3",
+      "bytes": 78488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.hmc",
+      "sha256": "40e4e07d56870819d3e6caa79708f788e228ec3aa9bf6c90bfed4be539aedbbf",
+      "bytes": 14235241
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/strict/human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.hmc",
+      "sha256": "40e4e07d56870819d3e6caa79708f788e228ec3aa9bf6c90bfed4be539aedbbf",
+      "bytes": 14235241
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/preview/front-view-assumed.png",
+      "sha256": "322c8dbd00c30f13b70c3a5cfb643effb42efb6e4dd9e72554e36618618cbde3",
+      "bytes": 273599
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/preview/side-view-assumed.png",
+      "sha256": "6f09b9afbb4941fc01faf0a9797280abc28263b2dafa169110e1308d58612456",
+      "bytes": 260219
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "a935b36e418e57fac797d4c282b5b21b130b19c934e9fe9f98378ccb08c0739a",
+      "bytes": 305573
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/exact-midsagittal/preview/front-view-assumed.png",
+      "sha256": "cee7725b24acd2e7ccdfaf39fb1b2a6edd1553b0df45a8a281ce7a0fc9ade1a1",
+      "bytes": 180559
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/exact-midsagittal/preview/side-view-assumed.png",
+      "sha256": "6325dbc4bc0ab94b19482f2b036bca3520fdbfc6cc3c35bdc10ce06e7312ec80",
+      "bytes": 240610
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/exact-midsagittal/preview/three-quarter-view-assumed.png",
+      "sha256": "a7fe304e21678ecba7b20368d1eea9fac2537bb342da18c97e8035088f32e5b4",
+      "bytes": 229134
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-06-07/p50/preview/front-view-assumed.png",
+      "sha256": "dc5a34b82ac24747cf8fdcd7ed29622403090ff5733b679d09e36b52b8a1eb5c",
+      "bytes": 277448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/girls-12-13/p50/preview/front-view-assumed.png",
+      "sha256": "9d5e0e9cd03889205b9cee495c68f64aff47bc9ef039a0d01ab7ac3ddab2502b",
+      "bytes": 275377
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/registered-variants/women-20-29/p50/preview/front-view-assumed.png",
+      "sha256": "322c8dbd00c30f13b70c3a5cfb643effb42efb6e4dd9e72554e36618618cbde3",
+      "bytes": 273599
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference-thoracoabdominal-calibration-lumen.10d",
+      "sha256": "ae06d49ff0315f6a3b6a7f03fd35c1feda7fc7de9b3fa12d45b5fcdba52d4bb5",
+      "bytes": 538816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference-thoracoabdominal-calibration-lumen.sdfb",
+      "sha256": "039d42ceaab0f598a9e3629b1f0855e61866562d4a39601a0195aed554b4e468",
+      "bytes": 392896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/sections/parasagittal-thoracoabdominal-envelope.json",
+      "sha256": "5d2a23b316137be850c8d847cc5ae01a596b5a7472caf841d5d3616bdf0c0aa1",
+      "bytes": 1323
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/sections/axial-trunk-reference.json",
+      "sha256": "5c5e731ebbd4918a70a85382178fd250b2e17787aa125cd22156e4d38b45629f",
+      "bytes": 1337
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.10d",
+      "sha256": "52cf29d5ebcb7fa963b03e6e957ac30ec2bd4d703cbd9ca3f0022c97c0d6a22d",
+      "bytes": 542720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.sdfb",
+      "sha256": "039d42ceaab0f598a9e3629b1f0855e61866562d4a39601a0195aed554b4e468",
+      "bytes": 392896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/authoring/cavity-pass-0.vibe",
+      "sha256": "953fc0653bfc9962553db6fdf55a0a4c262bd8fe7fe66e4e5453bfbfe6be272f",
+      "bytes": 179851
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference-craniospinal-calibration-lumen.10d",
+      "sha256": "f6700d8a34179d365988998eb3a5fa4a5d56b85fa44df5c45b8bc93e0a1ce1e1",
+      "bytes": 238464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference-craniospinal-calibration-lumen.sdfb",
+      "sha256": "595e0b0cb07007bcf6b58da00b2d8dea093c402e14ea2cd0c5f01f9c0c94caeb",
+      "bytes": 172864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/sections/coronal-allometric-variation.json",
+      "sha256": "bea411cd5bdf4ff4c47bdbeac64cdc8102d7a4af37b6f1b012c01e5cac75cf35",
+      "bytes": 1315
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/authoring/cavity-pass-1.vibe",
+      "sha256": "6676c4668c4ec3f547d2939e37cce4c6caa5dec071b99a0ced5e18c2296532ba",
+      "bytes": 175647
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/details/exact-midsagittal.10d",
+      "sha256": "acd4bd594f3fa444248caceecc7164c2a9a0c99e57468cb070167c0485ee5ed6",
+      "bytes": 87552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/authoring/exact-midsagittal.vibe",
+      "sha256": "e4b730477ca73c728e9244c6194d0c8cc6a9d2ad78ca04efe4a172f8fa0f5862",
+      "bytes": 174629
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p05/envelope.10d",
+      "sha256": "ca1d990eebfcd8602bf7980ea5847c84a21c4771b0907feecaf3c482712e68f2",
+      "bytes": 144832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p05/liver.10d",
+      "sha256": "f19f6f139d00fd68af57744ade630e5cf91d45ea6924c635b1101744fc5183c9",
+      "bytes": 44928
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p05/source.vibe",
+      "sha256": "f2c888ad93bdf7e33f5b08f555144fa763ad9e79733efa140c83924128a9dc9c",
+      "bytes": 199979
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p05/measurement.json",
+      "sha256": "293ff22151b5397560979a2e3c793f248cc21533862c4627a985091da07e8f49",
+      "bytes": 1561
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p50/envelope.10d",
+      "sha256": "49e1812086d2315f954887e94a38679823c1f8809aec4d750ccaf04aa645ae58",
+      "bytes": 144832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p50/liver.10d",
+      "sha256": "8bb72c6fe17c72721d07bcc973502a43e81e64e481c461cd017d0e1bdd9a8420",
+      "bytes": 45184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p50/source.vibe",
+      "sha256": "9c4dc89eeabfa126d2619cd27cd2fb626d018480020fd14430e403c84c5ea6b1",
+      "bytes": 199966
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p50/measurement.json",
+      "sha256": "7d5d7d09590678608e057dbf658293242c09db6de6aaabd7ce1d00842417f2d0",
+      "bytes": 1561
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p95/envelope.10d",
+      "sha256": "5ef548a95e0e4a2e902b3d655244dda40064cf04f5798a0f6be8d6a9602b09e6",
+      "bytes": 144832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p95/liver.10d",
+      "sha256": "f2f7afaeec066a794714b8229f9202ee0c92d5b174e4def3d4e02e8b2d46fbe5",
+      "bytes": 46016
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p95/source.vibe",
+      "sha256": "8e841225ce4752890b80f94d923f7335116be8ed384d144761288374c29ad52f",
+      "bytes": 199933
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-06-07/p95/measurement.json",
+      "sha256": "a0058079dc21e33dcdc323197a33e52f1e6c1ce3ae219b87e4537ee219c191e2",
+      "bytes": 1561
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p05/envelope.10d",
+      "sha256": "5fc3f18d884aa70683c95dd1fb0e9e16e008b671ec7da1587939fda08ed194f0",
+      "bytes": 144832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p05/liver.10d",
+      "sha256": "8764f4fcc3f4af15d2b9123a2aeabd1da567903f8de7306732f0ac7e68d3cf09",
+      "bytes": 46272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p05/source.vibe",
+      "sha256": "beac82f5c90e6a32449639d06347f1ecc767a346cc478bedda3ac91c882c3e96",
+      "bytes": 199965
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p05/measurement.json",
+      "sha256": "a32e87181ac072bd14e0d2e814c23a76397340fcf1db07579159bbcc12fcfaeb",
+      "bytes": 1561
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p50/envelope.10d",
+      "sha256": "56fee59e4bbbced6f9892f565edc6b4191bbd5461395d5fdd84f1ce360f60b06",
+      "bytes": 144832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p50/liver.10d",
+      "sha256": "95588603e73ea4dd854a3d542410d22b08825843298f77f4309dbdd7c99fd4c4",
+      "bytes": 46784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p50/source.vibe",
+      "sha256": "efa45da208e649f45fc6c778262435e6aa13397d7176ccab35424deed1b035dc",
+      "bytes": 199935
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p50/measurement.json",
+      "sha256": "0435cca2123bd43dcd4e06740fc69950a2f3c17d803b370fb08eae67fee025c0",
+      "bytes": 1564
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p95/envelope.10d",
+      "sha256": "98930014049989975ee87c794ad3ed3f6993fc9a0ed5f3f1fbe2cc11a2424d3c",
+      "bytes": 144256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p95/liver.10d",
+      "sha256": "2b9f24b367df85ac5187eb1d24c6238dd2ff6166799f7e4ad467819be24c295f",
+      "bytes": 45440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p95/source.vibe",
+      "sha256": "0357a59ba5fac0337554c224c07f1756607c9792492350dd4e12017bd9268259",
+      "bytes": 199925
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/girls-12-13/p95/measurement.json",
+      "sha256": "de361e2c10635a2a1c1549dd4e09c248f1f41ab9be09b8f89fece5f5a9984116",
+      "bytes": 1564
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p05/envelope.10d",
+      "sha256": "efce929a07e782343cb6c2b9a9710e4c33be0b37ad84df5c1a15902a705342f6",
+      "bytes": 145088
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p05/liver.10d",
+      "sha256": "451cfe70cdb05c20196cd2f70240e21b2704e58c8a00f998376b39eb31d0555b",
+      "bytes": 46784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p05/source.vibe",
+      "sha256": "14689a9db67bd0ff6b90aefdd6d34a8b93e10f1525d4571d1ca50abbf88086fd",
+      "bytes": 199971
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p05/measurement.json",
+      "sha256": "b1f63935eb1161f107f40c46df07284165701cb69f74a240816aae96da4cd866",
+      "bytes": 1562
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p50/envelope.10d",
+      "sha256": "bf8b4b0d95190e37dbdb4192a1af07bf5df11504d500133a7ab55c8af0b30472",
+      "bytes": 144832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p50/liver.10d",
+      "sha256": "97aa026a9d8284760e3d7f8bb1971ca9e4ea3141d57f19b2b36663a6a9fbb7d5",
+      "bytes": 45696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p50/radial-depth-d20.10d",
+      "sha256": "61a00ab7b78e380d8954ac71844ea2f119619ddc9987159f4a8fdf2c540694b1",
+      "bytes": 42624
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p50/radial-depth-d50.10d",
+      "sha256": "32e01e522f98a7af7bcf72b2cf2b646f8a4d5ec3902f362240f2c77e319207a8",
+      "bytes": 42880
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p50/radial-depth-d80.10d",
+      "sha256": "c1bca498af1c529acb228db958754406528d90b7cb09913b5e2ecf6c31b630ff",
+      "bytes": 42624
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p50/source.vibe",
+      "sha256": "64b783e30a3a5cf5003a82cecd650c5efa610855c73136b34db639cd69df3002",
+      "bytes": 268819
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p50/measurement.json",
+      "sha256": "279d0f8b409cd788d644d2f18f7395b703b94a1d6845cc53556e98d7c24aeaca",
+      "bytes": 1563
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p95/envelope.10d",
+      "sha256": "71a86fb4a1436291d7c7d21902b22e3c71f76f2bf4ae8d29e6a9c72fbc3cc0fb",
+      "bytes": 144000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p95/liver.10d",
+      "sha256": "1ff4b068925b254dbe60a4a0bb052b0b89f0671639f3c7390e7bd015087edef4",
+      "bytes": 45696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p95/source.vibe",
+      "sha256": "d6d1bf1e26658c1952480ed2e15c4a097497668d8ed6d11209a114f9bfaa0ff8",
+      "bytes": 199933
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/women-20-29/p95/measurement.json",
+      "sha256": "7fdc4f97b553fdf84026b5592391863a1183e00cee6bd7f8682f5b9adc5b7efe",
+      "bytes": 1564
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/reference/continuity-gate.json",
+      "sha256": "7bbcadd8d66f067d5b9aa8caaca12a9e27ef58fb835610e311e8c6969261b4e7",
+      "bytes": 6979
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/source.vibe",
+      "sha256": "32149eca6d48bc294c6739b92cbe68becfe9d7f61ce418f0ea60979d038a097d",
+      "bytes": 174427
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/element.n3",
+      "sha256": "18fa2148d54846f2be0d850a97f049e33ab36b7697e3efdb738686c1aca92bce",
+      "bytes": 20669
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/manifest.q42.yaml",
+      "sha256": "69e0ebe1b552a5c67dfa87dbf8035371af5b9dacee3f297a695ac951403733e8",
+      "bytes": 4735
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/partonomy-rules.n3",
+      "sha256": "4d87e099bd1a9bb6766bbd8b32edb7be4384993b495b3667fa3feadc2e968af0",
+      "bytes": 505
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/authorship.n3",
+      "sha256": "1d3cad40521b4b7a36c31d102c8e5285c27acff02fd481d57b6e42c56b0bdbb6",
+      "bytes": 750
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/element.shex",
+      "sha256": "a6ad80a10dd840db8c325d555756ce1172521d2303f5e1e6dc0b20813fc8cc78",
+      "bytes": 348
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/species.md",
+      "sha256": "a9cb766189adfa50289a7fe8cc8d7640e5bf4f318313f0f48dc5f1f4174b8a1d",
+      "bytes": 1801
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/element.shacl.ttl",
+      "sha256": "4c9fddde25ae75ae30e16af1781cbf91fe0f10fde91b64b6ae0d22f09d865a37",
+      "bytes": 1086
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/rights/authorship.n3",
+      "sha256": "1d3cad40521b4b7a36c31d102c8e5285c27acff02fd481d57b6e42c56b0bdbb6",
+      "bytes": 750
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/element.q42",
+      "sha256": "bf155566a37e65845b5d7aee3a16e8d025ace7bcec9f697dc2f4b04cf9c04383",
+      "bytes": 13345
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/human-adult-and-developmental-anthropometric-allometric-reference-variation-calibration-envelope-skl2.q42",
+      "sha256": "3bce58a5ff16c09e910cb68e0330b2e6c5ad555b74fd2ac7640c891573e98517",
+      "bytes": 13345
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/source-register.json",
+      "sha256": "1e577eb20e112eeb1eca2b90df08345b3a2c1e7696d5be2947c4a79df99eb2e6",
+      "bytes": 2072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/export/semantic-parity.json",
+      "sha256": "da695c93c557cd84d4957c6b2cce454dffc3839a7e118045b61e420b88771746",
+      "bytes": 5096
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/topology-and-openings.json",
+      "sha256": "2e7292f3bdff969f8632e022ee563bd7bd17f5f59ce1014be4afded0e2396c7f",
+      "bytes": 153979
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/cavity-iri-gate.json",
+      "sha256": "b301b9bd2b44ce591d7aa30eb96ed0638a7d59c6d0c892d7f9d17252db2499c6",
+      "bytes": 9631
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/verify-outputs.log",
+      "sha256": "45181ecb6d08c6db5ec261e8d4d6115c814a8c6006b975d899522e73a8def737",
+      "bytes": 2423
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/strict-reopen.log",
+      "sha256": "036083bdb7f7d2a057b9667a2712621d9d8032b96534eb91ea2c58a748603695",
+      "bytes": 640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/validate-model.log",
+      "sha256": "9e720cc17b66edbda3eda5ad1f5059c02e48a7996047d440e470a36b62652ac5",
+      "bytes": 7348
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/model-parameter-ledger.json",
+      "sha256": "832ffeba98efadd0299056a0e43d61c5dd3e14b90cd5765f205bf983c7b612bf",
+      "bytes": 5916
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/native-model-validation-receipt.json",
+      "sha256": "12e1478a330b4da69fc23c894cca9bf335d1e204ad685fcdafb9a060fa567d91",
+      "bytes": 5595
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/hmc-member-sha256.json",
+      "sha256": "cabf07e5c4f125b52427348d9755ccc55764793cf8f26e874e196ab5cc72c391",
+      "bytes": 8517
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/repack.vibe",
+      "sha256": "5f7f5a2231b8c4580506fde5f7103bc5676a6f5d10c1956f0228b7e098037660",
+      "bytes": 5530
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/canonical/preview/review-receipt.json",
+      "sha256": "6e45d97b8ac0b7c32bb7a41edb090f87c3b6a0f15230200d48e920cd03d788cb",
+      "bytes": 3907
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/geometry/geometry-gate.json",
+      "sha256": "570609018c699ee8eaf3d595dcdded6831ed1ee6ddec810c5506dd2e70f1a9ed",
+      "bytes": 144934
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave66/var-reference-calibration-r1/native-d/geometry/export/anatomy.10d",
+      "sha256": "21a274e8d8fe0b6dcd4ccfb538aa5fb72dac7ba77270782248394d64d3ef72e3",
+      "bytes": 144832
+    }
+  ]
+}
